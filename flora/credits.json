@@ -1,0 +1,38 @@
+{
+  "name": "Fern 02",
+  "species": "Unspecified fern. Decorative scenery only. Not a taxonomic specimen.",
+  "source": "https://polyhaven.com/a/fern_02",
+  "authors": {
+    "Rob Tuytel": "scanning",
+    "Rico Cilliers": "modeling"
+  },
+  "license": "CC0 1.0",
+  "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "usage": "Adaptation and redistribution permitted. Source credit retained for provenance.",
+  "files": [
+    {
+      "name": "fern-bed-1024.glb",
+      "bytes": 171196,
+      "sha256": "8e7c5097a4ab76487868894463c75b0c81c709078e907292924d2ea4843d52fb",
+      "triangles": 1600,
+      "nodes": [
+        "fern_02_a",
+        "fern_02_d"
+      ],
+      "errors": 0,
+      "modifications": "Retained variants a and d. Packed diffuse and alpha, omitted roughness, omitted normal in low detail. Compressed WebP and Meshopt. Instanced and scaled for display."
+    },
+    {
+      "name": "fern-bed-512.glb",
+      "bytes": 96416,
+      "sha256": "f052d040878532f1c1d7cbba410f50038148a0ed2519b7f60e77a074289d0514",
+      "triangles": 1600,
+      "nodes": [
+        "fern_02_a",
+        "fern_02_d"
+      ],
+      "errors": 0,
+      "modifications": "Retained variants a and d. Packed diffuse and alpha, omitted roughness, omitted normal in low detail. Compressed WebP and Meshopt. Instanced and scaled for display."
+    }
+  ]
+}

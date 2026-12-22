@@ -1,0 +1,275 @@
+[
+  {
+    "id": "crab",
+    "title": "美洲藍蟹",
+    "latin": "Callinectes sapidus",
+    "credit": "Smithsonian Institution · Smithsonian Environmental Research Center · DPO 200038",
+    "location": "No collection locality inferred",
+    "record": "edanmdm:dpo_3d_200038",
+    "source": "https://3d.si.edu/object/3d/b0bf6d44-af22-40dc-bd85-7d66255be4a7",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptations": "Museum Web3D derivatives unchanged. Rotated for display, rescaled and rendered to thumbnails. Reuse, adaptation and redistribution allowed. Retain the source for identification. No endorsement implied.",
+    "dimensionsMm": [
+      220,
+      155,
+      67
+    ],
+    "files": {
+      "low": {
+        "file": "specimens/crab-low.glb",
+        "original": "https://3d-api.si.edu/content/document/b0bf6d44-af22-40dc-bd85-7d66255be4a7/blue-crab-20k-512-thumb.glb",
+        "sha256": "35baac6b2854b0d516a78e254b7c845bd49f084ed2f5dc9495f34a8a82ffe195",
+        "bytes": 153276,
+        "triangles": 20000,
+        "geometryErrors": 0,
+        "warningCodes": []
+      },
+      "fine": {
+        "file": "specimens/crab-fine.glb",
+        "original": "https://3d-api.si.edu/content/document/b0bf6d44-af22-40dc-bd85-7d66255be4a7/blue-crab-150k-1024-low.glb",
+        "sha256": "ba7fa95746a75a717b8f37a99bc520e9700c22005cb45bf8b291f9fb06b78823",
+        "bytes": 749788,
+        "triangles": 150000,
+        "geometryErrors": 0,
+        "warningCodes": [
+          "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE"
+        ]
+      }
+    }
+  },
+  {
+    "id": "coral",
+    "title": "鹿角珊瑚標本",
+    "latin": "Acropora secale",
+    "credit": "Smithsonian Institution · NMNH - Invertebrate Zoology Dept. · USNM 268",
+    "location": "East Indies, South Pacific Ocean",
+    "record": "edanmdm:nmnhinvertebratezoology_11042783",
+    "source": "https://3d.si.edu/object/3d/cb2e1f4d-8eaa-454b-b61d-cc78b6b64b7b",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptations": "Museum Web3D derivatives unchanged. Rotated for display, rescaled and rendered to thumbnails. Reuse, adaptation and redistribution allowed. Retain the source for identification. No endorsement implied.",
+    "dimensionsMm": [
+      258,
+      223,
+      168
+    ],
+    "files": {
+      "low": {
+        "file": "specimens/coral-low.glb",
+        "original": "https://3d-api.si.edu/content/document/cb2e1f4d-8eaa-454b-b61d-cc78b6b64b7b/usnm_268-20k-thumb.glb",
+        "sha256": "53ce9dea6492a7f9344bf77a3c1de72131789632258a980044dbea0a28e28928",
+        "bytes": 238108,
+        "triangles": 20000,
+        "geometryErrors": 0,
+        "warningCodes": []
+      },
+      "fine": {
+        "file": "specimens/coral-fine.glb",
+        "original": "https://3d-api.si.edu/content/document/cb2e1f4d-8eaa-454b-b61d-cc78b6b64b7b/usnm_268-150k-1024-low.glb",
+        "sha256": "141d379617fadff6f2517faa99d8857f0f47e68c828a571d09f006662249a626",
+        "bytes": 1361484,
+        "triangles": 150000,
+        "geometryErrors": 0,
+        "warningCodes": [
+          "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE"
+        ]
+      }
+    }
+  },
+  {
+    "id": "staghorn",
+    "title": "鹿角珊瑚",
+    "latin": "Acropora cervicornis",
+    "credit": "Smithsonian Institution · NMNH - Invertebrate Zoology Dept. · USNM 15478",
+    "location": "Florida Keys, Dry Tortugas, Florida, United States, North Atlantic Ocean",
+    "record": "edanmdm:nmnhinvertebratezoology_10844",
+    "source": "https://3d.si.edu/object/3d/8e3e67d1-591a-4488-b437-dee35e796d9e",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptations": "Museum Web3D derivatives unchanged. Rotated for display, rescaled and rendered to thumbnails. Reuse, adaptation and redistribution allowed. Retain the source for identification. No endorsement implied.",
+    "dimensionsMm": [
+      216,
+      155,
+      114
+    ],
+    "files": {
+      "low": {
+        "file": "specimens/staghorn-low.glb",
+        "original": "https://3d-api.si.edu/content/document/8e3e67d1-591a-4488-b437-dee35e796d9e/Acropora_cervicornis-20k-thumb.glb",
+        "sha256": "290a62bf5d4285c3d9c607fc0456633f1274889b567ffeffe707c898c8ca5d01",
+        "bytes": 205708,
+        "triangles": 20000,
+        "geometryErrors": 0,
+        "warningCodes": []
+      },
+      "fine": {
+        "file": "specimens/staghorn-fine.glb",
+        "original": "https://3d-api.si.edu/content/document/8e3e67d1-591a-4488-b437-dee35e796d9e/Acropora_cervicornis-150k-1024-low.glb",
+        "sha256": "877acdb92e1926983f82436b1bac120eeb17b1d878f2810dca8eb431c4b7e07f",
+        "bytes": 1281372,
+        "triangles": 150000,
+        "geometryErrors": 0,
+        "warningCodes": [
+          "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE"
+        ]
+      }
+    }
+  },
+  {
+    "id": "elkhorn",
+    "title": "掌狀鹿角珊瑚",
+    "latin": "Acropora palmata",
+    "credit": "Smithsonian Institution · NMNH - Invertebrate Zoology Dept. · USNM 3968",
+    "location": "Florida, United States, North Atlantic Ocean",
+    "record": "edanmdm:nmnhinvertebratezoology_18131",
+    "source": "https://3d.si.edu/object/3d/6fd30c79-3345-4d06-b27c-99d5b320ce5f",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptations": "Museum Web3D derivatives unchanged. Rotated for display, rescaled and rendered to thumbnails. Reuse, adaptation and redistribution allowed. Retain the source for identification. No endorsement implied.",
+    "dimensionsMm": [
+      315,
+      263,
+      289
+    ],
+    "files": {
+      "low": {
+        "file": "specimens/elkhorn-low.glb",
+        "original": "https://3d-api.si.edu/content/document/6fd30c79-3345-4d06-b27c-99d5b320ce5f/usnm_3968-20k-thumb.glb",
+        "sha256": "8ffb230a8261a83afe372897d0110dd5f811fae7bdbd0de9c258327611a785ea",
+        "bytes": 170648,
+        "triangles": 20000,
+        "geometryErrors": 0,
+        "warningCodes": []
+      },
+      "fine": {
+        "file": "specimens/elkhorn-fine.glb",
+        "original": "https://3d-api.si.edu/content/document/6fd30c79-3345-4d06-b27c-99d5b320ce5f/usnm_3968-150k-512-low.glb",
+        "sha256": "09df9bbd7c6c9d483295eb90d38db4af8b397bfda8465d17e2ee7adea98d6044",
+        "bytes": 632228,
+        "triangles": 150000,
+        "geometryErrors": 0,
+        "warningCodes": [
+          "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE"
+        ]
+      }
+    }
+  },
+  {
+    "id": "finger",
+    "title": "指形鹿角珊瑚",
+    "latin": "Acropora digitifera",
+    "credit": "Smithsonian Institution · NMNH - Invertebrate Zoology Dept. · USNM 48086",
+    "location": "Jiddah, 20 Mile North Of, 'The Creek', Off Abhor, Saudi Arabia, Indian Ocean",
+    "record": "edanmdm:nmnhinvertebratezoology_22889",
+    "source": "https://3d.si.edu/object/3d/bfcdeb60-2d75-4a04-8d16-52f216b33351",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptations": "Museum Web3D derivatives unchanged. Rotated for display, rescaled and rendered to thumbnails. Reuse, adaptation and redistribution allowed. Retain the source for identification. No endorsement implied.",
+    "dimensionsMm": [
+      29,
+      52,
+      25
+    ],
+    "files": {
+      "low": {
+        "file": "specimens/finger-low.glb",
+        "original": "https://3d-api.si.edu/content/document/bfcdeb60-2d75-4a04-8d16-52f216b33351/USNM_48086_macro-20k-thumb.glb",
+        "sha256": "68866d26d0f62a3e1981f82c6b4e9fae0f794f3bd2b41d1a2a36add4f023deeb",
+        "bytes": 173548,
+        "triangles": 20000,
+        "geometryErrors": 0,
+        "warningCodes": []
+      },
+      "fine": {
+        "file": "specimens/finger-fine.glb",
+        "original": "https://3d-api.si.edu/content/document/bfcdeb60-2d75-4a04-8d16-52f216b33351/USNM_48086_macro-150k-1024-low.glb",
+        "sha256": "c0332716da703c881382ea626f6a8560d0ef6ad30a22ac04842b61e5841086c7",
+        "bytes": 1054380,
+        "triangles": 150000,
+        "geometryErrors": 0,
+        "warningCodes": [
+          "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE"
+        ]
+      }
+    }
+  },
+  {
+    "id": "brain",
+    "title": "溝紋腦珊瑚",
+    "latin": "Diploria labyrinthiformis",
+    "credit": "Smithsonian Institution · NMNH - Invertebrate Zoology Dept. · USNM 74947",
+    "location": "Carrie Bow Cay, Patch Reef 1 Km NW Of, Belize, North Atlantic Ocean",
+    "record": "edanmdm:nmnhinvertebratezoology_46797",
+    "source": "https://3d.si.edu/object/3d/87738412-3acd-45d1-bff4-3ab67093470e",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptations": "Museum Web3D derivatives unchanged. Rotated for display, rescaled and rendered to thumbnails. Reuse, adaptation and redistribution allowed. Retain the source for identification. No endorsement implied.",
+    "dimensionsMm": [
+      100,
+      108,
+      100
+    ],
+    "files": {
+      "low": {
+        "file": "specimens/brain-low.glb",
+        "original": "https://3d-api.si.edu/content/document/87738412-3acd-45d1-bff4-3ab67093470e/USNM_74947-20k-thumb.glb",
+        "sha256": "19296958f14fb20ef19fd6b15ace44297ceaed37086af8adc15e429aac9d266a",
+        "bytes": 240124,
+        "triangles": 20000,
+        "geometryErrors": 0,
+        "warningCodes": []
+      },
+      "fine": {
+        "file": "specimens/brain-fine.glb",
+        "original": "https://3d-api.si.edu/content/document/87738412-3acd-45d1-bff4-3ab67093470e/USNM_74947-150k-1024-low.glb",
+        "sha256": "ec0d683730943b40d75673d2ee3fec16d8c9c90e7d50fd88f50c1de5c64a4785",
+        "bytes": 1416584,
+        "triangles": 150000,
+        "geometryErrors": 0,
+        "warningCodes": [
+          "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE"
+        ]
+      }
+    }
+  },
+  {
+    "id": "porites",
+    "title": "柱形微孔珊瑚",
+    "latin": "Porites cylindrica",
+    "credit": "Smithsonian Institution · NMNH - Invertebrate Zoology Dept. · USNM 708",
+    "location": "Fiji, South Pacific Ocean",
+    "record": "edanmdm:nmnhinvertebratezoology_42764",
+    "source": "https://3d.si.edu/object/3d/1bc97e79-1481-4040-9580-916de1034c0e",
+    "license": "CC0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "adaptations": "Museum Web3D derivatives unchanged. Rotated for display, rescaled and rendered to thumbnails. Reuse, adaptation and redistribution allowed. Retain the source for identification. No endorsement implied.",
+    "dimensionsMm": [
+      128,
+      118,
+      72
+    ],
+    "files": {
+      "low": {
+        "file": "specimens/porites-low.glb",
+        "original": "https://3d-api.si.edu/content/document/1bc97e79-1481-4040-9580-916de1034c0e/Porites_cylindrica-20k-thumb.glb",
+        "sha256": "0e96a7bee8e2b5f4e2454f0faafd438f2d2122f48ad19374e91d73c1e02f6252",
+        "bytes": 174552,
+        "triangles": 20000,
+        "geometryErrors": 0,
+        "warningCodes": []
+      },
+      "fine": {
+        "file": "specimens/porites-fine.glb",
+        "original": "https://3d-api.si.edu/content/document/1bc97e79-1481-4040-9580-916de1034c0e/Porites_cylindrica-150k-1024-low.glb",
+        "sha256": "fc82f6b3cbe733e164ecc9a9bced22d5562905e6ce7405e2135bb21cea1e191f",
+        "bytes": 892736,
+        "triangles": 149999,
+        "geometryErrors": 0,
+        "warningCodes": [
+          "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE"
+        ]
+      }
+    }
+  }
+]

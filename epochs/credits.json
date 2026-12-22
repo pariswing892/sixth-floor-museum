@@ -1,0 +1,74 @@
+[
+  {
+    "id": "pine_bark",
+    "artist": "Dimitrios Savva",
+    "source": "https://polyhaven.com/a/pine_bark",
+    "license": "CC0 1.0",
+    "terms": "https://polyhaven.com/en/license",
+    "sources": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/pine_bark/pine_bark_diff_1k.jpg",
+        "sha256": "89ddfbff0388d30caff902ba600cdf75eb1e651ca71ece6594b5a9b27abb47ab"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/pine_bark/pine_bark_ao_1k.jpg",
+        "sha256": "10dc4aba5e505b28ed3cfafa7c44309b87a97aa03ad4ed99280361a77c10bb44"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/pine_bark/pine_bark_nor_gl_1k.jpg",
+        "sha256": "666e5f175a010f12577687dd8029125bff99110e6a97958afb295b34266437db"
+      }
+    ],
+    "files": [
+      {
+        "name": "public/epochs/bark-low.webp",
+        "sha256": "6f59b66369c47e1d3babd9c421399b68db88423b85bc237680edf19e9203d438"
+      },
+      {
+        "name": "public/epochs/bark-study.webp",
+        "sha256": "5ad828fa5ed17b9db6028b105384c62114fdb1190d698e18825d9017e3b7e612"
+      },
+      {
+        "name": "public/epochs/bark-normal.webp",
+        "sha256": "0be0fca7f97b2fa376de42fe4097c9a64caf5c753f0eb2dab978dd19f4d425b8"
+      }
+    ],
+    "modifications": "Luminance with baked ambient occlusion, regraded, resized and WebP compressed. Normal texture resized and compressed. Redistributable including adaptations. Contemporary surface references only, no species or palaeo-site identification."
+  },
+  {
+    "id": "dry_ground_rocks",
+    "artist": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/dry_ground_rocks",
+    "license": "CC0 1.0",
+    "terms": "https://polyhaven.com/en/license",
+    "sources": [
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dry_ground_rocks/dry_ground_rocks_diff_1k.jpg",
+        "sha256": "491ac5be54859171730c620ad768a615f600b81ce00d83bbeab8a7aed7b199d8"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dry_ground_rocks/dry_ground_rocks_ao_1k.jpg",
+        "sha256": "e425feccc700d33aec02daacb898b427ab5284b24ad695894a0981e251978831"
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dry_ground_rocks/dry_ground_rocks_nor_gl_1k.jpg",
+        "sha256": "0bba49a710d0d1f7497ac7c72db2f0ed622ed07397539ce2d5ba756bf5fb3051"
+      }
+    ],
+    "files": [
+      {
+        "name": "public/epochs/bank-low.webp",
+        "sha256": "0337837afc07f1d109b65df7fa25edd28ba91b42f6814d6180360fc534866579"
+      },
+      {
+        "name": "public/epochs/bank-study.webp",
+        "sha256": "86149c20168af8682ef36f250ab3dd656b980e7145302fb4ef4cf651b59ad037"
+      },
+      {
+        "name": "public/epochs/bank-normal.webp",
+        "sha256": "b9f75a248666a7e71d311ed438e3cb10022a3010c39dcbb4642d8d38db2205fa"
+      }
+    ],
+    "modifications": "Luminance with baked ambient occlusion, regraded, resized and WebP compressed. Normal texture resized and compressed. Redistributable including adaptations. Contemporary surface references only, no species or palaeo-site identification."
+  }
+]

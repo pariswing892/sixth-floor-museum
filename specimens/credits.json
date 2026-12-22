@@ -1,0 +1,1681 @@
+{
+  "edition": "六樓童話科學館 Museum Master Edition · 2026-12-14",
+  "notice": "各項授權各自適用。未經另行許可，校本素材只供本遊戲使用。",
+  "records": [
+    {
+      "item": "蠵龜頭骨 B 32 · Caretta caretta · Skull scan",
+      "credit": "Patrizia17 · Natural History Museum of the University of Pisa",
+      "source": "https://commons.wikimedia.org/wiki/File:Caretta_caretta_skull_3d_scan_Natural_History_Museum_University_of_Pisa_B_32.stl",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "adaptations": "B 32 scan and its derivatives, including the Blender source, low/fine GLBs, illustrative ivory colouring, thumbnails and illustrations of this skull, remain under CC BY-SA 4.0. Modified by scaling, decimation, UV unwrap, ambient occlusion, normal baking, colouring and compression. No endorsement implied."
+    },
+    {
+      "item": "三角龍骨架 · Triceratops horridus · Hatcher · USNM PAL 500000",
+      "credit": "National Museum of Natural History, Smithsonian Institution · 3D Digitization Program",
+      "source": "https://www.si.edu/object/3d/triceratops-horridus-marsh-1889:d8c623be-4ebc-11ea-b77f-2e728ce88125",
+      "license": "CC0 1.0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "adaptations": "Original 150k and 20k Voyager meshes of a composite skeletal mount, oriented and scaled in game."
+    },
+    {
+      "item": "菊石化石 · Cleoniceras besairiei · PRI 70601",
+      "credit": "Emily Hauf · Paleontological Research Institution · Digital Atlas of Ancient Life",
+      "source": "https://commons.wikimedia.org/wiki/File:Cleoniceras_besairiei_(PRI_70601).stl",
+      "license": "CC0 1.0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "adaptations": "Decimation, UV unwrap, normal bake, ambient occlusion and compression. Stone texture added for illustration."
+    },
+    {
+      "item": "Rock 01 · 示意石紋",
+      "credit": "Rob Tuytel · Poly Haven",
+      "source": "https://polyhaven.com/a/rock_01",
+      "license": "CC0 1.0",
+      "terms": "https://polyhaven.com/en/license",
+      "adaptations": "512 px WebP diffuse, not the original specimen colour."
+    },
+    {
+      "item": "原有十三件校本立體展品及新增五件植物模型",
+      "credit": "六樓童話科學館 Premium · 校本製作",
+      "description": "立體教學模型及科學復原。軟組織、姿態、顏色與動作屬推演。每件觀察頁提供科學依據。"
+    },
+    {
+      "item": "Draco decoder",
+      "credit": "Google Draco Authors",
+      "source": "https://github.com/google/draco",
+      "terms": "/sixth-floor-museum/draco/LICENSE.txt",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "crab",
+      "title": "美洲藍蟹",
+      "latin": "Callinectes sapidus",
+      "credit": "Smithsonian Institution · Smithsonian Environmental Research Center · DPO 200038",
+      "location": "No collection locality inferred",
+      "record": "edanmdm:dpo_3d_200038",
+      "source": "https://3d.si.edu/object/3d/b0bf6d44-af22-40dc-bd85-7d66255be4a7",
+      "license": "CC0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "adaptations": "Museum Web3D derivatives unchanged. Rotated for display, rescaled and rendered to thumbnails. Reuse, adaptation and redistribution allowed. Retain the source for identification. No endorsement implied.",
+      "dimensionsMm": [
+        220,
+        155,
+        67
+      ],
+      "files": {
+        "low": {
+          "file": "specimens/crab-low.glb",
+          "original": "https://3d-api.si.edu/content/document/b0bf6d44-af22-40dc-bd85-7d66255be4a7/blue-crab-20k-512-thumb.glb",
+          "sha256": "35baac6b2854b0d516a78e254b7c845bd49f084ed2f5dc9495f34a8a82ffe195",
+          "bytes": 153276,
+          "triangles": 20000,
+          "geometryErrors": 0,
+          "warningCodes": []
+        },
+        "fine": {
+          "file": "specimens/crab-fine.glb",
+          "original": "https://3d-api.si.edu/content/document/b0bf6d44-af22-40dc-bd85-7d66255be4a7/blue-crab-150k-1024-low.glb",
+          "sha256": "ba7fa95746a75a717b8f37a99bc520e9700c22005cb45bf8b291f9fb06b78823",
+          "bytes": 749788,
+          "triangles": 150000,
+          "geometryErrors": 0,
+          "warningCodes": [
+            "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE"
+          ]
+        }
+      }
+    },
+    {
+      "id": "coral",
+      "title": "鹿角珊瑚標本",
+      "latin": "Acropora secale",
+      "credit": "Smithsonian Institution · NMNH - Invertebrate Zoology Dept. · USNM 268",
+      "location": "East Indies, South Pacific Ocean",
+      "record": "edanmdm:nmnhinvertebratezoology_11042783",
+      "source": "https://3d.si.edu/object/3d/cb2e1f4d-8eaa-454b-b61d-cc78b6b64b7b",
+      "license": "CC0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "adaptations": "Museum Web3D derivatives unchanged. Rotated for display, rescaled and rendered to thumbnails. Reuse, adaptation and redistribution allowed. Retain the source for identification. No endorsement implied.",
+      "dimensionsMm": [
+        258,
+        223,
+        168
+      ],
+      "files": {
+        "low": {
+          "file": "specimens/coral-low.glb",
+          "original": "https://3d-api.si.edu/content/document/cb2e1f4d-8eaa-454b-b61d-cc78b6b64b7b/usnm_268-20k-thumb.glb",
+          "sha256": "53ce9dea6492a7f9344bf77a3c1de72131789632258a980044dbea0a28e28928",
+          "bytes": 238108,
+          "triangles": 20000,
+          "geometryErrors": 0,
+          "warningCodes": []
+        },
+        "fine": {
+          "file": "specimens/coral-fine.glb",
+          "original": "https://3d-api.si.edu/content/document/cb2e1f4d-8eaa-454b-b61d-cc78b6b64b7b/usnm_268-150k-1024-low.glb",
+          "sha256": "141d379617fadff6f2517faa99d8857f0f47e68c828a571d09f006662249a626",
+          "bytes": 1361484,
+          "triangles": 150000,
+          "geometryErrors": 0,
+          "warningCodes": [
+            "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE"
+          ]
+        }
+      }
+    },
+    {
+      "id": "staghorn",
+      "title": "鹿角珊瑚",
+      "latin": "Acropora cervicornis",
+      "credit": "Smithsonian Institution · NMNH - Invertebrate Zoology Dept. · USNM 15478",
+      "location": "Florida Keys, Dry Tortugas, Florida, United States, North Atlantic Ocean",
+      "record": "edanmdm:nmnhinvertebratezoology_10844",
+      "source": "https://3d.si.edu/object/3d/8e3e67d1-591a-4488-b437-dee35e796d9e",
+      "license": "CC0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "adaptations": "Museum Web3D derivatives unchanged. Rotated for display, rescaled and rendered to thumbnails. Reuse, adaptation and redistribution allowed. Retain the source for identification. No endorsement implied.",
+      "dimensionsMm": [
+        216,
+        155,
+        114
+      ],
+      "files": {
+        "low": {
+          "file": "specimens/staghorn-low.glb",
+          "original": "https://3d-api.si.edu/content/document/8e3e67d1-591a-4488-b437-dee35e796d9e/Acropora_cervicornis-20k-thumb.glb",
+          "sha256": "290a62bf5d4285c3d9c607fc0456633f1274889b567ffeffe707c898c8ca5d01",
+          "bytes": 205708,
+          "triangles": 20000,
+          "geometryErrors": 0,
+          "warningCodes": []
+        },
+        "fine": {
+          "file": "specimens/staghorn-fine.glb",
+          "original": "https://3d-api.si.edu/content/document/8e3e67d1-591a-4488-b437-dee35e796d9e/Acropora_cervicornis-150k-1024-low.glb",
+          "sha256": "877acdb92e1926983f82436b1bac120eeb17b1d878f2810dca8eb431c4b7e07f",
+          "bytes": 1281372,
+          "triangles": 150000,
+          "geometryErrors": 0,
+          "warningCodes": [
+            "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE"
+          ]
+        }
+      }
+    },
+    {
+      "id": "elkhorn",
+      "title": "掌狀鹿角珊瑚",
+      "latin": "Acropora palmata",
+      "credit": "Smithsonian Institution · NMNH - Invertebrate Zoology Dept. · USNM 3968",
+      "location": "Florida, United States, North Atlantic Ocean",
+      "record": "edanmdm:nmnhinvertebratezoology_18131",
+      "source": "https://3d.si.edu/object/3d/6fd30c79-3345-4d06-b27c-99d5b320ce5f",
+      "license": "CC0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "adaptations": "Museum Web3D derivatives unchanged. Rotated for display, rescaled and rendered to thumbnails. Reuse, adaptation and redistribution allowed. Retain the source for identification. No endorsement implied.",
+      "dimensionsMm": [
+        315,
+        263,
+        289
+      ],
+      "files": {
+        "low": {
+          "file": "specimens/elkhorn-low.glb",
+          "original": "https://3d-api.si.edu/content/document/6fd30c79-3345-4d06-b27c-99d5b320ce5f/usnm_3968-20k-thumb.glb",
+          "sha256": "8ffb230a8261a83afe372897d0110dd5f811fae7bdbd0de9c258327611a785ea",
+          "bytes": 170648,
+          "triangles": 20000,
+          "geometryErrors": 0,
+          "warningCodes": []
+        },
+        "fine": {
+          "file": "specimens/elkhorn-fine.glb",
+          "original": "https://3d-api.si.edu/content/document/6fd30c79-3345-4d06-b27c-99d5b320ce5f/usnm_3968-150k-512-low.glb",
+          "sha256": "09df9bbd7c6c9d483295eb90d38db4af8b397bfda8465d17e2ee7adea98d6044",
+          "bytes": 632228,
+          "triangles": 150000,
+          "geometryErrors": 0,
+          "warningCodes": [
+            "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE"
+          ]
+        }
+      }
+    },
+    {
+      "id": "finger",
+      "title": "指形鹿角珊瑚",
+      "latin": "Acropora digitifera",
+      "credit": "Smithsonian Institution · NMNH - Invertebrate Zoology Dept. · USNM 48086",
+      "location": "Jiddah, 20 Mile North Of, 'The Creek', Off Abhor, Saudi Arabia, Indian Ocean",
+      "record": "edanmdm:nmnhinvertebratezoology_22889",
+      "source": "https://3d.si.edu/object/3d/bfcdeb60-2d75-4a04-8d16-52f216b33351",
+      "license": "CC0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "adaptations": "Museum Web3D derivatives unchanged. Rotated for display, rescaled and rendered to thumbnails. Reuse, adaptation and redistribution allowed. Retain the source for identification. No endorsement implied.",
+      "dimensionsMm": [
+        29,
+        52,
+        25
+      ],
+      "files": {
+        "low": {
+          "file": "specimens/finger-low.glb",
+          "original": "https://3d-api.si.edu/content/document/bfcdeb60-2d75-4a04-8d16-52f216b33351/USNM_48086_macro-20k-thumb.glb",
+          "sha256": "68866d26d0f62a3e1981f82c6b4e9fae0f794f3bd2b41d1a2a36add4f023deeb",
+          "bytes": 173548,
+          "triangles": 20000,
+          "geometryErrors": 0,
+          "warningCodes": []
+        },
+        "fine": {
+          "file": "specimens/finger-fine.glb",
+          "original": "https://3d-api.si.edu/content/document/bfcdeb60-2d75-4a04-8d16-52f216b33351/USNM_48086_macro-150k-1024-low.glb",
+          "sha256": "c0332716da703c881382ea626f6a8560d0ef6ad30a22ac04842b61e5841086c7",
+          "bytes": 1054380,
+          "triangles": 150000,
+          "geometryErrors": 0,
+          "warningCodes": [
+            "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE"
+          ]
+        }
+      }
+    },
+    {
+      "id": "brain",
+      "title": "溝紋腦珊瑚",
+      "latin": "Diploria labyrinthiformis",
+      "credit": "Smithsonian Institution · NMNH - Invertebrate Zoology Dept. · USNM 74947",
+      "location": "Carrie Bow Cay, Patch Reef 1 Km NW Of, Belize, North Atlantic Ocean",
+      "record": "edanmdm:nmnhinvertebratezoology_46797",
+      "source": "https://3d.si.edu/object/3d/87738412-3acd-45d1-bff4-3ab67093470e",
+      "license": "CC0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "adaptations": "Museum Web3D derivatives unchanged. Rotated for display, rescaled and rendered to thumbnails. Reuse, adaptation and redistribution allowed. Retain the source for identification. No endorsement implied.",
+      "dimensionsMm": [
+        100,
+        108,
+        100
+      ],
+      "files": {
+        "low": {
+          "file": "specimens/brain-low.glb",
+          "original": "https://3d-api.si.edu/content/document/87738412-3acd-45d1-bff4-3ab67093470e/USNM_74947-20k-thumb.glb",
+          "sha256": "19296958f14fb20ef19fd6b15ace44297ceaed37086af8adc15e429aac9d266a",
+          "bytes": 240124,
+          "triangles": 20000,
+          "geometryErrors": 0,
+          "warningCodes": []
+        },
+        "fine": {
+          "file": "specimens/brain-fine.glb",
+          "original": "https://3d-api.si.edu/content/document/87738412-3acd-45d1-bff4-3ab67093470e/USNM_74947-150k-1024-low.glb",
+          "sha256": "ec0d683730943b40d75673d2ee3fec16d8c9c90e7d50fd88f50c1de5c64a4785",
+          "bytes": 1416584,
+          "triangles": 150000,
+          "geometryErrors": 0,
+          "warningCodes": [
+            "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE"
+          ]
+        }
+      }
+    },
+    {
+      "id": "porites",
+      "title": "柱形微孔珊瑚",
+      "latin": "Porites cylindrica",
+      "credit": "Smithsonian Institution · NMNH - Invertebrate Zoology Dept. · USNM 708",
+      "location": "Fiji, South Pacific Ocean",
+      "record": "edanmdm:nmnhinvertebratezoology_42764",
+      "source": "https://3d.si.edu/object/3d/1bc97e79-1481-4040-9580-916de1034c0e",
+      "license": "CC0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "adaptations": "Museum Web3D derivatives unchanged. Rotated for display, rescaled and rendered to thumbnails. Reuse, adaptation and redistribution allowed. Retain the source for identification. No endorsement implied.",
+      "dimensionsMm": [
+        128,
+        118,
+        72
+      ],
+      "files": {
+        "low": {
+          "file": "specimens/porites-low.glb",
+          "original": "https://3d-api.si.edu/content/document/1bc97e79-1481-4040-9580-916de1034c0e/Porites_cylindrica-20k-thumb.glb",
+          "sha256": "0e96a7bee8e2b5f4e2454f0faafd438f2d2122f48ad19374e91d73c1e02f6252",
+          "bytes": 174552,
+          "triangles": 20000,
+          "geometryErrors": 0,
+          "warningCodes": []
+        },
+        "fine": {
+          "file": "specimens/porites-fine.glb",
+          "original": "https://3d-api.si.edu/content/document/1bc97e79-1481-4040-9580-916de1034c0e/Porites_cylindrica-150k-1024-low.glb",
+          "sha256": "fc82f6b3cbe733e164ecc9a9bced22d5562905e6ce7405e2135bb21cea1e191f",
+          "bytes": 892736,
+          "triangles": 149999,
+          "geometryErrors": 0,
+          "warningCodes": [
+            "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE"
+          ]
+        }
+      }
+    },
+    {
+      "id": "pigeon",
+      "name": "岩鴿頭骨",
+      "english": "Rock pigeon skull",
+      "latin": "Columba livia",
+      "author": "SimoneFarina77",
+      "institution": "Natural History Museum of the University of Pisa · AV 6664",
+      "source": "https://commons.wikimedia.org/wiki/File:Columba_livia_3d_scan_Natural_History_Museum_University_of_Pisa_AV_6664.stl",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/50/Columba_livia_3d_scan_Natural_History_Museum_University_of_Pisa_AV_6664.stl",
+      "sizeSource": "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/documents/ogatt/Columba_livia%20-%20Rock%20Dove.pdf#page=1",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Display orientation, simplification, UV unwrap, ambient occlusion, normal bake, compression, illustrative colouring and rendered thumbnails. Display stand partially trimmed. Source and derivatives of this object retain the stated licence. No endorsement implied.",
+      "sourceSha256": "7d2f5cecbb6aaccb164643b7efc101cd774e0638c1e923709e11926fd1c780df"
+    },
+    {
+      "id": "owl",
+      "name": "短耳鴞頭骨",
+      "english": "Short-eared owl skull",
+      "latin": "Asio flammeus",
+      "author": "SimoneFarina77",
+      "institution": "Natural History Museum of the University of Pisa · AV 7077",
+      "source": "https://commons.wikimedia.org/wiki/File:Asio_flammeus_3d_scan_Natural_History_Museum_University_of_Pisa_AV_7077.stl",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Asio_flammeus_3d_scan_Natural_History_Museum_University_of_Pisa_AV_7077.stl",
+      "sizeSource": "https://www.env.gov.bc.ca/fia/documents/fieldguide_speciesatrisk_coast.pdf#page=70",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Display orientation, simplification, UV unwrap, ambient occlusion, normal bake, compression, illustrative colouring and rendered thumbnails. Display stand partially trimmed. Source and derivatives of this object retain the stated licence. No endorsement implied.",
+      "sourceSha256": "656d2ad40d0e7356bf466a3fed2181a27a0925e99382864093aff03643f7c091"
+    },
+    {
+      "id": "lovebird",
+      "name": "紅頭牡丹鸚鵡骨架",
+      "english": "Red-headed lovebird skeleton",
+      "latin": "Agapornis pullarius",
+      "author": "Patrizia17",
+      "institution": "Natural History Museum of the University of Pisa · AV-6924",
+      "source": "https://commons.wikimedia.org/wiki/File:Agapornis_pullarius_3d_scan_Natural_History_Museum_University_of_Pisa_AV-6924.stl",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Agapornis_pullarius_3d_scan_Natural_History_Museum_University_of_Pisa_AV-6924.stl",
+      "sizeSource": "https://www.zootierliste.de/en/?art=2130510&familie=24417&klasse=2&ordnung=244&subhaltungen=2",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Display orientation, simplification, UV unwrap, ambient occlusion, normal bake, compression, illustrative colouring and rendered thumbnails. Display stand partially trimmed. Source and derivatives of this object retain the stated licence. No endorsement implied.",
+      "sourceSha256": "7ff2a9cdad40087c9e747d449c27342ca4648618df2c097af20d242614cf2d5c"
+    },
+    {
+      "id": "camel",
+      "name": "單峰駱駝骨架",
+      "english": "Dromedary skeleton",
+      "latin": "Camelus dromedarius",
+      "author": "SimoneFarina77",
+      "institution": "Natural History Museum of the University of Pisa · C 2832",
+      "source": "https://commons.wikimedia.org/wiki/File:Camelus_dromedarius_3d_scan_Natural_History_Museum_University_of_Pisa_C_2832.stl",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Camelus_dromedarius_3d_scan_Natural_History_Museum_University_of_Pisa_C_2832.stl",
+      "sizeSource": "https://animaldiversity.org/accounts/Camelus_dromedarius/",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Display orientation, simplification, UV unwrap, ambient occlusion, normal bake, compression, illustrative colouring and rendered thumbnails. Source and derivatives of this object retain the stated licence. No endorsement implied.",
+      "sourceSha256": "11b4caa92f1b37cef3ff9d0f2d266ec5186923071154e511b1e6e1d25bd4e5fd"
+    },
+    {
+      "id": "snapper",
+      "name": "擬鱷龜頭骨",
+      "english": "Common snapping turtle skull",
+      "latin": "Chelydra serpentina",
+      "author": "SimoneFarina77",
+      "institution": "Natural History Museum of the University of Pisa · B 2030",
+      "source": "https://commons.wikimedia.org/wiki/File:Chelydra_serpentina_3d_scan_Natural_History_Museum_University_of_Pisa_B_2030.stl",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/87/Chelydra_serpentina_3d_scan_Natural_History_Museum_University_of_Pisa_B_2030.stl",
+      "sizeSource": "https://srelherp.uga.edu/turtles/common-snapping-turtle/",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Display orientation, simplification, UV unwrap, ambient occlusion, normal bake, compression, illustrative colouring and rendered thumbnails. Source and derivatives of this object retain the stated licence. No endorsement implied.",
+      "sourceSha256": "925952520df440b1a6f6e7dac71ecd1c4d3cce822e3c02f3b08d7a9cc4f2fbbd"
+    },
+    {
+      "id": "nile",
+      "name": "尼羅鱷頭骨",
+      "english": "Nile crocodile skull",
+      "latin": "Crocodylus niloticus",
+      "author": "Patrizia17",
+      "institution": "Natural History Museum of the University of Pisa · B 2163",
+      "source": "https://commons.wikimedia.org/wiki/File:Crocodylus_niloticus_3d_scan_Natural_History_Museum_University_of_Pisa_B_2163.stl",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/49/Crocodylus_niloticus_3d_scan_Natural_History_Museum_University_of_Pisa_B_2163.stl",
+      "sizeSource": "https://iucncsg.org/crocodylians/crocodylus-niloticus/",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Display orientation, simplification, UV unwrap, ambient occlusion, normal bake, compression, illustrative colouring and rendered thumbnails. Source and derivatives of this object retain the stated licence. No endorsement implied.",
+      "sourceSha256": "acf6e632142b2ee5395a3258e2a5383fd460bbea0d090e98c15ead450909d643"
+    },
+    {
+      "id": "gharial",
+      "name": "恆河鱷頭骨",
+      "english": "Gharial skull",
+      "latin": "Gavialis gangeticus",
+      "author": "Patrizia17",
+      "institution": "Natural History Museum of the University of Pisa · B 57",
+      "source": "https://commons.wikimedia.org/wiki/File:Gavialis_gangeticus_3d_scan_Natural_History_Museum_University_of_Pisa_B_57.stl",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Gavialis_gangeticus_3d_scan_Natural_History_Museum_University_of_Pisa_B_57.stl",
+      "sizeSource": "https://rmlh.nic.in/WriteReadData/LINKS/1a72754963-db3c-42f0-a2d5-a53833286056.pdf#page=248",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Display orientation, simplification, UV unwrap, ambient occlusion, normal bake, compression, illustrative colouring and rendered thumbnails. Small isolated fragments filtered. Source and derivatives of this object retain the stated licence. No endorsement implied.",
+      "sourceSha256": "643cc2e50da1a64cabed0092747d4064cc58c0741a2cce91eabbd08bb7510552"
+    },
+    {
+      "id": "walrus",
+      "name": "海象頭骨",
+      "english": "Walrus skull",
+      "latin": "Odobenus rosmarus",
+      "author": "Patrizia17",
+      "institution": "Natural History Museum of the University of Pisa · C 1215",
+      "source": "https://commons.wikimedia.org/wiki/File:Odobenus_rosmarus_3d_scan_Natural_History_Museum_University_of_Pisa_C_1215.stl",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Odobenus_rosmarus_3d_scan_Natural_History_Museum_University_of_Pisa_C_1215.stl",
+      "sizeSource": "https://repository.library.noaa.gov/view/noaa/39015/noaa_39015_DS1.pdf#page=71",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Display orientation, simplification, UV unwrap, ambient occlusion, normal bake, compression, illustrative colouring and rendered thumbnails. Source and derivatives of this object retain the stated licence. No endorsement implied.",
+      "sourceSha256": "3b020ab22467df7d474dae8dbbf0f1d700f45b6d898092124c35ba975a7452de"
+    },
+    {
+      "id": "harpseal",
+      "name": "豎琴海豹骨架",
+      "english": "Harp seal skeleton",
+      "latin": "Pagophilus groenladicus",
+      "author": "Patrizia17",
+      "institution": "Natural History Museum of the University of Pisa · C 1401",
+      "source": "https://commons.wikimedia.org/wiki/File:Pagophilus_groenladicus_3d_scan_Natural_History_Museum_University_of_Pisa_C_1401.stl",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Pagophilus_groenladicus_3d_scan_Natural_History_Museum_University_of_Pisa_C_1401.stl",
+      "sizeSource": "https://www.fisheries.noaa.gov/species/harp-seal",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Display orientation, simplification, UV unwrap, ambient occlusion, normal bake, compression, illustrative colouring and rendered thumbnails. Source and derivatives of this object retain the stated licence. No endorsement implied.",
+      "sourceSha256": "5c22991caf6bacfdf25a99148272cbb974e931c3f5c9e0d0646b4b305f8cbc3d"
+    },
+    {
+      "id": "minke",
+      "name": "小鬚鯨骨架",
+      "english": "Common minke whale skeleton",
+      "latin": "Balaenoptera acutorostrata",
+      "author": "Patrizia17",
+      "institution": "Natural History Museum of the University of Pisa · C 261",
+      "source": "https://commons.wikimedia.org/wiki/File:Balaenoptera_acutorostrata_3d_scan_Natural_History_Museum_University_of_Pisa_C_261.stl",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Balaenoptera_acutorostrata_3d_scan_Natural_History_Museum_University_of_Pisa_C_261.stl",
+      "sizeSource": "https://media.fisheries.noaa.gov/2021-05/KittyHawk_2021IHA_App_OPR1.pdf?null=#page=25",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Display orientation, simplification, UV unwrap, ambient occlusion, normal bake, compression, illustrative colouring and rendered thumbnails. Source and derivatives of this object retain the stated licence. No endorsement implied.",
+      "sourceSha256": "e485b9867e6086a9a2097a4e039f0af763e4c81d4680a1eb2c36d3b5fa1389c4"
+    },
+    {
+      "id": "pagurus",
+      "name": "寄居蟹正模",
+      "english": "Hermit crab · holotype",
+      "latin": "Pagurus fraserorum",
+      "author": "Landschoff, J., Komai, T., du Plessis, A., Gouws,G., Griffiths, C.L. 2018. MicroCT imaging applied to description of a new species of Pagurus Fabricius, 1775 (Crustacea: Decapoda: Anomura: Paguridae), with selection of three-dimensional type data. PLoS ONE. 13(9): e0203107",
+      "institution": "Iziko South African Museum · SAMC MB-A066790",
+      "source": "https://doi.org/10.1371/journal.pone.0203107.s001",
+      "original": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0203107.s001",
+      "sizeSource": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0203107",
+      "license": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "Display orientation, simplification, UV unwrap, ambient occlusion, normal bake, compression, illustrative colouring and rendered thumbnails. Small isolated fragments filtered. Source and derivatives of this object retain the stated licence. No endorsement implied.",
+      "sourceSha256": "fda9dbc0d9c1b782f0170d12fc3f2803b1d50e2408d39ff7d0297ffffb218499"
+    },
+    {
+      "id": "midge",
+      "name": "幽蚊幼蟲頭部",
+      "english": "Phantom midge larval head",
+      "latin": "Chaoborus obscuripes",
+      "author": "S. Kruppert, L. Deussen, L. C. Weiss, M. Horstmann, J. O. Wolff, T. Kleinteich, S. N. Gorb & R. Tollrian (2019)",
+      "institution": "Ruhr University Bochum and co-authors · PLOS ONE e0214013 S2 Fig",
+      "source": "https://doi.org/10.1371/journal.pone.0214013.s002",
+      "original": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0214013.s002",
+      "sizeSource": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0214013",
+      "license": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "modifications": "Display orientation, simplification, UV unwrap, ambient occlusion, normal bake, compression, illustrative colouring and rendered thumbnails. Small isolated fragments filtered. Source and derivatives of this object retain the stated licence. No endorsement implied.",
+      "sourceSha256": "80d090a2f59a8e9c3fa437a7931519cd96d9980d2a6b7daee84f3d649d55c9a9"
+    }
+  ],
+  "scenery": [
+    {
+      "name": "Fern 02",
+      "species": "Unspecified fern. Decorative scenery only. Not a taxonomic specimen.",
+      "source": "https://polyhaven.com/a/fern_02",
+      "authors": {
+        "Rob Tuytel": "scanning",
+        "Rico Cilliers": "modeling"
+      },
+      "license": "CC0 1.0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "usage": "Adaptation and redistribution permitted. Source credit retained for provenance.",
+      "files": [
+        {
+          "name": "fern-bed-1024.glb",
+          "bytes": 171196,
+          "sha256": "8e7c5097a4ab76487868894463c75b0c81c709078e907292924d2ea4843d52fb",
+          "triangles": 1600,
+          "nodes": [
+            "fern_02_a",
+            "fern_02_d"
+          ],
+          "errors": 0,
+          "modifications": "Retained variants a and d. Packed diffuse and alpha, omitted roughness, omitted normal in low detail. Compressed WebP and Meshopt. Instanced and scaled for display."
+        },
+        {
+          "name": "fern-bed-512.glb",
+          "bytes": 96416,
+          "sha256": "f052d040878532f1c1d7cbba410f50038148a0ed2519b7f60e77a074289d0514",
+          "triangles": 1600,
+          "nodes": [
+            "fern_02_a",
+            "fern_02_d"
+          ],
+          "errors": 0,
+          "modifications": "Retained variants a and d. Packed diffuse and alpha, omitted roughness, omitted normal in low detail. Compressed WebP and Meshopt. Instanced and scaled for display."
+        }
+      ]
+    },
+    {
+      "id": "pine_bark",
+      "artist": "Dimitrios Savva",
+      "source": "https://polyhaven.com/a/pine_bark",
+      "license": "CC0 1.0",
+      "terms": "https://polyhaven.com/en/license",
+      "sources": [
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/pine_bark/pine_bark_diff_1k.jpg",
+          "sha256": "89ddfbff0388d30caff902ba600cdf75eb1e651ca71ece6594b5a9b27abb47ab"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/pine_bark/pine_bark_ao_1k.jpg",
+          "sha256": "10dc4aba5e505b28ed3cfafa7c44309b87a97aa03ad4ed99280361a77c10bb44"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/pine_bark/pine_bark_nor_gl_1k.jpg",
+          "sha256": "666e5f175a010f12577687dd8029125bff99110e6a97958afb295b34266437db"
+        }
+      ],
+      "files": [
+        {
+          "name": "public/epochs/bark-low.webp",
+          "sha256": "6f59b66369c47e1d3babd9c421399b68db88423b85bc237680edf19e9203d438"
+        },
+        {
+          "name": "public/epochs/bark-study.webp",
+          "sha256": "5ad828fa5ed17b9db6028b105384c62114fdb1190d698e18825d9017e3b7e612"
+        },
+        {
+          "name": "public/epochs/bark-normal.webp",
+          "sha256": "0be0fca7f97b2fa376de42fe4097c9a64caf5c753f0eb2dab978dd19f4d425b8"
+        }
+      ],
+      "modifications": "Luminance with baked ambient occlusion, regraded, resized and WebP compressed. Normal texture resized and compressed. Redistributable including adaptations. Contemporary surface references only, no species or palaeo-site identification."
+    },
+    {
+      "id": "dry_ground_rocks",
+      "artist": "Rob Tuytel",
+      "source": "https://polyhaven.com/a/dry_ground_rocks",
+      "license": "CC0 1.0",
+      "terms": "https://polyhaven.com/en/license",
+      "sources": [
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dry_ground_rocks/dry_ground_rocks_diff_1k.jpg",
+          "sha256": "491ac5be54859171730c620ad768a615f600b81ce00d83bbeab8a7aed7b199d8"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dry_ground_rocks/dry_ground_rocks_ao_1k.jpg",
+          "sha256": "e425feccc700d33aec02daacb898b427ab5284b24ad695894a0981e251978831"
+        },
+        {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dry_ground_rocks/dry_ground_rocks_nor_gl_1k.jpg",
+          "sha256": "0bba49a710d0d1f7497ac7c72db2f0ed622ed07397539ce2d5ba756bf5fb3051"
+        }
+      ],
+      "files": [
+        {
+          "name": "public/epochs/bank-low.webp",
+          "sha256": "0337837afc07f1d109b65df7fa25edd28ba91b42f6814d6180360fc534866579"
+        },
+        {
+          "name": "public/epochs/bank-study.webp",
+          "sha256": "86149c20168af8682ef36f250ab3dd656b980e7145302fb4ef4cf651b59ad037"
+        },
+        {
+          "name": "public/epochs/bank-normal.webp",
+          "sha256": "b9f75a248666a7e71d311ed438e3cb10022a3010c39dcbb4642d8d38db2205fa"
+        }
+      ],
+      "modifications": "Luminance with baked ambient occlusion, regraded, resized and WebP compressed. Normal texture resized and compressed. Redistributable including adaptations. Contemporary surface references only, no species or palaeo-site identification."
+    },
+    {
+      "name": "Rock 01 • reused plinth material",
+      "artist": "Rob Tuytel",
+      "source": "https://polyhaven.com/a/rock_01",
+      "terms": "https://polyhaven.com/en/license",
+      "license": "CC0 1.0",
+      "modification": "Resized and compressed WebP from original base colour. Decoration, not a specimen."
+    }
+  ],
+  "index": [
+    {
+      "id": "hatcher",
+      "name": "三角龍骨架",
+      "english": "Triceratops · Hatcher",
+      "latin": "Triceratops horridus",
+      "kind": "館藏骨架復原",
+      "author": "Smithsonian · NMNH, USNM PAL 500000 · 3D Digitization Program",
+      "license": "CC0 1.0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modelSource": "https://www.si.edu/object/3d/triceratops-horridus-marsh-1889:d8c623be-4ebc-11ea-b77f-2e728ce88125",
+      "reference": "https://www.si.edu/object/3d/triceratops-horridus-marsh-1889:d8c623be-4ebc-11ea-b77f-2e728ce88125",
+      "modifications": "Original 150k and 20k Voyager meshes of a composite skeletal mount, oriented and scaled in game.",
+      "size": "數碼骨架三軸跨度約 2.81、5.88 和 1.68 米。姿勢影響跨度，不能當成動物體長。展架含翻模和補配骨件，並非單一個體的完整原骨。",
+      "scaleExampleMM": [
+        "骨架原座標跨度",
+        5880,
+        "一米尺",
+        1000
+      ],
+      "habitat": "白堊紀晚期的北美洲西部。這件藏品的化石來自今天美國懷俄明州。",
+      "science": "從長角向後看，頸盾也是頭骨的一部分。科學家用另一側的骨作鏡像補配，重建了部分缺失的骨骼。",
+      "parts": [
+        "眉角",
+        "頸盾",
+        "肋骨"
+      ]
+    },
+    {
+      "id": "ammonite",
+      "name": "菊石化石",
+      "english": "Ammonite · PRI 70601",
+      "latin": "Cleoniceras besairiei",
+      "kind": "館藏標本數碼模型",
+      "author": "Emily Hauf · Paleontological Research Institution · PRI 70601 · Digital Atlas of Ancient Life。已減面、烘焙及另配石紋（Rob Tuytel，Poly Haven，CC0）。",
+      "license": "CC0 1.0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modelSource": "https://commons.wikimedia.org/wiki/File:Cleoniceras_besairiei_(PRI_70601).stl",
+      "reference": "https://commons.wikimedia.org/wiki/File:Cleoniceras_besairiei_(PRI_70601).stl",
+      "modifications": "Decimation, UV unwrap, normal bake, ambient occlusion and compression. Stone texture added for illustration.",
+      "size": "這件化石的最大直徑約 12 厘米，相當於一把 30 厘米尺的五分之二。",
+      "scaleExampleMM": [
+        "標本直徑",
+        120,
+        "間尺",
+        300
+      ],
+      "habitat": "白堊紀海洋。菊石是已滅絕的頭足類，與今天的魷魚同屬頭足綱。",
+      "science": "由中央沿螺旋向外走，殼圈愈來愈大。模型來自真化石。原檔沒有色彩，石紋是為了幫助觀察而加上的。",
+      "parts": [
+        "臍部",
+        "外圈"
+      ]
+    },
+    {
+      "id": "turtle",
+      "name": "蠵龜頭骨",
+      "english": "Loggerhead skull · B 32",
+      "latin": "Caretta caretta",
+      "kind": "博物館標本掃描",
+      "author": "Patrizia17 · Natural History Museum of the University of Pisa · B 32。原件及此減面、烘焙、壓縮和配色的改作同樣採用",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modelSource": "https://commons.wikimedia.org/wiki/File:Caretta_caretta_skull_3d_scan_Natural_History_Museum_University_of_Pisa_B_32.stl",
+      "reference": "https://commons.wikimedia.org/wiki/File:Caretta_caretta_skull_3d_scan_Natural_History_Museum_University_of_Pisa_B_32.stl",
+      "modifications": "B 32 scan and its derivatives, including the Blender source, low/fine GLBs, illustrative ivory colouring, thumbnails and illustrations of this skull, remain under CC BY-SA 4.0. Modified by scaling, decimation, UV unwrap, ambient occlusion, normal baking, colouring and compression. No endorsement implied.",
+      "size": "成年蠵龜背甲長約 76–91 厘米。原檔未註明頭骨長度，不能由畫面直接量度。",
+      "scaleExampleMM": [
+        "活體背甲例子",
+        900,
+        "一米尺",
+        1000
+      ],
+      "habitat": "現代海洋。蠵龜會到沿岸水域覓食，雌龜會到沙灘產卵。",
+      "science": "頭骨兩側有很大的眼眶。蠵龜的頭部有強壯的顎肌，能咬碎有硬殼的獵物。骨色是示意。",
+      "parts": [
+        "眼眶",
+        "上顎"
+      ]
+    },
+    {
+      "id": "loggerhead",
+      "name": "蠵龜",
+      "english": "Loggerhead sea turtle",
+      "latin": "Caretta caretta",
+      "kind": "教學復原",
+      "author": "大埔舊墟公立學校《六樓童話科學館》校本專案",
+      "license": "本作自製，僅供本作使用。保留權利。",
+      "terms": null,
+      "modelSource": "自製立體教具及復原，無外部模型網址",
+      "reference": "https://www.fisheries.noaa.gov/species/loggerhead-turtle",
+      "modifications": "可隨專案修改，未另授予校外轉載權。顏色與姿態為示意。",
+      "size": "本模型的背甲長約 90 厘米，略短於一米尺。",
+      "scaleExampleMM": [
+        "背甲例子",
+        900,
+        "一米尺",
+        1000
+      ],
+      "habitat": "常見於溫帶及亞熱帶海域。幼龜可在遠洋生活，長大後不少會到近岸覓食。",
+      "science": "像其他海龜一樣，牠要浮上海面呼吸。這是物種示意，體色和游姿並非頭骨標本所屬個體的紀錄。",
+      "parts": [
+        "頭和喙",
+        "肋盾",
+        "前鰭肢"
+      ]
+    },
+    {
+      "id": "dino",
+      "name": "布氏長頸巨龍",
+      "english": "Giraffatitan",
+      "latin": "Giraffatitan brancai",
+      "kind": "科學復原",
+      "author": "大埔舊墟公立學校《六樓童話科學館》校本專案",
+      "license": "本作自製，僅供本作使用。保留權利。",
+      "terms": null,
+      "modelSource": "自製立體教具及復原，無外部模型網址",
+      "reference": "https://www.museumfuernaturkunde.berlin/besuch-planen/die-ausstellung/saurierwelt/",
+      "modifications": "可隨專案修改，未另授予校外轉載權。顏色與姿態為示意。",
+      "size": "柏林展出骨架高約 13 米，約等於 10 把 1.3 米的尺。",
+      "scaleExampleMM": [
+        "展架高度",
+        13000,
+        "一米尺",
+        1000
+      ],
+      "habitat": "侏羅紀晚期的非洲東部。坦桑尼亞化石產區當時有沿岸平原。",
+      "science": "這種吃植物的蜥腳類前肢較長，肩膊比臀部高。皮膚顏色、斑紋及頸部姿勢都是推想。",
+      "parts": [
+        "長頸",
+        "高肩",
+        "尾部"
+      ]
+    },
+    {
+      "id": "leaf",
+      "name": "扶桑的葉",
+      "english": "Chinese hibiscus leaf",
+      "latin": "Hibiscus × rosa-sinensis",
+      "kind": "教學模型",
+      "author": "大埔舊墟公立學校《六樓童話科學館》校本專案",
+      "license": "本作自製，僅供本作使用。保留權利。",
+      "terms": null,
+      "modelSource": "自製立體教具及復原，無外部模型網址",
+      "reference": "https://www.iplant.cn/foc/pdf/Hibiscus.pdf#page=4",
+      "modifications": "可隨專案修改，未另授予校外轉載權。顏色與姿態為示意。",
+      "size": "葉片長約 4–9 厘米，量度時不計葉柄。",
+      "scaleExampleMM": [
+        "葉片長例子",
+        60,
+        "間尺",
+        150
+      ],
+      "habitat": "扶桑又叫朱槿，常種在溫暖地區的花園和綠籬。",
+      "science": "從葉柄往上看。粗大的葉脈分出細脈，再連成網。葉脈裏有運送水和養分的組織。",
+      "parts": [
+        "主脈",
+        "側脈",
+        "葉緣"
+      ]
+    },
+    {
+      "id": "cone",
+      "name": "馬尾松球果",
+      "english": "Masson pine cone",
+      "latin": "Pinus massoniana",
+      "kind": "教學模型",
+      "author": "大埔舊墟公立學校《六樓童話科學館》校本專案",
+      "license": "本作自製，僅供本作使用。保留權利。",
+      "terms": null,
+      "modelSource": "自製立體教具及復原，無外部模型網址",
+      "reference": "https://www.conifers.org/~conifers/pi/Pinus_massoniana.php",
+      "modifications": "可隨專案修改，未另授予校外轉載權。顏色與姿態為示意。",
+      "size": "成熟球果通常長約 4–7 厘米。",
+      "scaleExampleMM": [
+        "球果長例子",
+        50,
+        "間尺",
+        150
+      ],
+      "habitat": "香港郊野可見馬尾松，過去亦廣泛種植。",
+      "science": "這是成熟時張開的球果。松樹的種子在種鱗上發育。球果沒有包裹種子的果肉。",
+      "parts": [
+        "種鱗",
+        "球果柄"
+      ]
+    },
+    {
+      "id": "flower",
+      "name": "扶桑花",
+      "english": "Chinese hibiscus",
+      "latin": "Hibiscus × rosa-sinensis",
+      "kind": "教學模型",
+      "author": "大埔舊墟公立學校《六樓童話科學館》校本專案",
+      "license": "本作自製，僅供本作使用。保留權利。",
+      "terms": null,
+      "modelSource": "自製立體教具及復原，無外部模型網址",
+      "reference": "https://www.iplant.cn/foc/pdf/Hibiscus.pdf#page=4",
+      "modifications": "可隨專案修改，未另授予校外轉載權。顏色與姿態為示意。",
+      "size": "花冠直徑約 6–10 厘米，品種之間有差異。",
+      "scaleExampleMM": [
+        "花徑例子",
+        80,
+        "間尺",
+        150
+      ],
+      "habitat": "熱帶和亞熱帶的庭園常栽種這種灌木。",
+      "science": "單瓣扶桑的花心伸出一條長柱。轉向側面找黃色花藥，再看末端五個紅色柱頭。",
+      "parts": [
+        "花瓣",
+        "花藥",
+        "柱頭"
+      ]
+    },
+    {
+      "id": "bee",
+      "name": "西方蜜蜂工蜂",
+      "english": "Western honey bee · worker",
+      "latin": "Apis mellifera",
+      "kind": "教學模型",
+      "author": "大埔舊墟公立學校《六樓童話科學館》校本專案",
+      "license": "本作自製，僅供本作使用。保留權利。",
+      "terms": null,
+      "modelSource": "自製立體教具及復原，無外部模型網址",
+      "reference": "https://extension.missouri.edu/publications/m403",
+      "modifications": "可隨專案修改，未另授予校外轉載權。顏色與姿態為示意。",
+      "size": "工蜂體長約 10–15 毫米，不計觸角。",
+      "scaleExampleMM": [
+        "體長例子",
+        12,
+        "一厘米",
+        10
+      ],
+      "habitat": "群居在樹洞或蜂箱等地方，會飛到花園和農田採集花蜜及花粉。",
+      "science": "找一找六隻腳和兩對翅。訪花時，蜂身上的毛可沾上花粉。傳粉時有些花粉會留在另一朵花的柱頭上。",
+      "parts": [
+        "複眼",
+        "胸部",
+        "腹部"
+      ]
+    },
+    {
+      "id": "pollen",
+      "name": "扶桑花粉粒",
+      "english": "Chinese hibiscus pollen",
+      "latin": "Hibiscus × rosa-sinensis",
+      "kind": "教學模型",
+      "author": "大埔舊墟公立學校《六樓童話科學館》校本專案",
+      "license": "本作自製，僅供本作使用。保留權利。",
+      "terms": null,
+      "modelSource": "自製立體教具及復原，無外部模型網址",
+      "reference": "https://www.pakbs.org/pjbot/PDFs/40%284%29/PJB40%284%291561.pdf#page=2",
+      "modifications": "可隨專案修改，未另授予校外轉載權。顏色與姿態為示意。",
+      "size": "一項研究的花粉直徑約 143–190 微米，即 0.143–0.190 毫米。",
+      "scaleExampleMM": [
+        "直徑例子",
+        0.15,
+        "一毫米",
+        1
+      ],
+      "habitat": "在花藥裏形成。微觀模型放大了花粉外壁的細節。",
+      "science": "一粒花粉近似球形，表面有刺和許多孔。不同植物的花粉可以有不同的形狀和花紋。",
+      "parts": [
+        "外壁的刺",
+        "萌發孔"
+      ]
+    },
+    {
+      "id": "seed",
+      "name": "馬尾松種子",
+      "english": "Winged seed of Masson pine",
+      "latin": "Pinus massoniana",
+      "kind": "教學模型",
+      "author": "大埔舊墟公立學校《六樓童話科學館》校本專案",
+      "license": "本作自製，僅供本作使用。保留權利。",
+      "terms": null,
+      "modelSource": "自製立體教具及復原，無外部模型網址",
+      "reference": "https://www.conifers.org/~conifers/pi/Pinus_massoniana.php",
+      "modifications": "可隨專案修改，未另授予校外轉載權。顏色與姿態為示意。",
+      "size": "種子長約 4–6 毫米，連種翅約 15–21 毫米。",
+      "scaleExampleMM": [
+        "不計種翅",
+        5,
+        "一厘米",
+        10
+      ],
+      "habitat": "香港郊野可見。種子在馬尾松球果的種鱗上發育。",
+      "science": "種子一端連着薄薄的種翅。風吹時，種翅有助種子飄到較遠的地方。",
+      "parts": [
+        "種子",
+        "種翅"
+      ]
+    },
+    {
+      "id": "trilobite",
+      "name": "三葉蟲",
+      "english": "Trilobite",
+      "latin": "Elrathia kingii",
+      "kind": "教學復原",
+      "author": "大埔舊墟公立學校《六樓童話科學館》校本專案",
+      "license": "本作自製，僅供本作使用。保留權利。",
+      "terms": null,
+      "modelSource": "自製立體教具及復原，無外部模型網址",
+      "reference": "https://doi.org/10.1002/spp2.1331",
+      "modifications": "可隨專案修改，未另授予校外轉載權。顏色與姿態為示意。",
+      "size": "化石例子長約 2.5 厘米",
+      "scaleExampleMM": [
+        "背甲例子",
+        25,
+        "一厘米",
+        10
+      ],
+      "habitat": "寒武紀的海底，化石見於今天美國猶他州。",
+      "science": "這是背甲形態的立體拓模示意。沿頭到尾的方向看，中間一葉、左右各一葉。薄薄的背面沒有復原腹足。",
+      "parts": [
+        "頭甲",
+        "胸節",
+        "尾甲"
+      ]
+    },
+    {
+      "id": "tiktaalik",
+      "name": "提塔利克魚",
+      "english": "Tiktaalik",
+      "latin": "Tiktaalik roseae",
+      "kind": "科學復原",
+      "author": "大埔舊墟公立學校《六樓童話科學館》校本專案",
+      "license": "本作自製，僅供本作使用。保留權利。",
+      "terms": null,
+      "modelSource": "自製立體教具及復原，無外部模型網址",
+      "reference": "https://news.uchicago.edu/story/discovery-new-fossils-reveals-key-link-evolution-hind-limbs",
+      "modifications": "可隨專案修改，未另授予校外轉載權。顏色與姿態為示意。",
+      "size": "體長可達約 2.7 米",
+      "scaleExampleMM": [
+        "體長例子",
+        2700,
+        "一米尺",
+        1000
+      ],
+      "habitat": "約 3.75 億年前的淺淡水域，化石見於今天加拿大北部。",
+      "science": "牠有鱗和鰭，也有能活動的頸。胸鰭內有類似腕部的骨。顏色、姿態及尾部輪廓是推測。",
+      "parts": [
+        "頭頂的眼",
+        "胸鰭",
+        "腹鰭"
+      ]
+    },
+    {
+      "id": "ichthyostega",
+      "name": "魚石螈",
+      "english": "Ichthyostega",
+      "latin": "Ichthyostega",
+      "kind": "科學復原",
+      "author": "大埔舊墟公立學校《六樓童話科學館》校本專案",
+      "license": "本作自製，僅供本作使用。保留權利。",
+      "terms": null,
+      "modelSource": "自製立體教具及復原，無外部模型網址",
+      "reference": "https://www.nature.com/articles/347066a0",
+      "modifications": "可隨專案修改，未另授予校外轉載權。顏色與姿態為示意。",
+      "size": "體長約 1.5 米",
+      "scaleExampleMM": [
+        "體長例子",
+        1500,
+        "一米尺",
+        1000
+      ],
+      "habitat": "泥盆紀晚期的古水域，化石見於今天格陵蘭東部。",
+      "science": "魚石螈是早期四足動物。能看見趾，也不能單憑這點斷定牠每天在岸上待多久。顏色、姿態及前足輪廓是推測。",
+      "parts": [
+        "前肢",
+        "後足"
+      ]
+    },
+    {
+      "id": "triceratops",
+      "name": "三角龍",
+      "english": "Triceratops",
+      "latin": "Triceratops",
+      "kind": "科學復原",
+      "author": "大埔舊墟公立學校《六樓童話科學館》校本專案",
+      "license": "本作自製，僅供本作使用。保留權利。",
+      "terms": null,
+      "modelSource": "自製立體教具及復原，無外部模型網址",
+      "reference": "https://www.nhm.ac.uk/discover/dino-directory/triceratops.html",
+      "modifications": "可隨專案修改，未另授予校外轉載權。顏色與姿態為示意。",
+      "size": "體長約 9 米",
+      "scaleExampleMM": [
+        "體長例子",
+        9000,
+        "一米尺",
+        1000
+      ],
+      "habitat": "約 6,800 萬至 6,600 萬年前，北美洲西部的陸地。",
+      "science": "三角龍用喙切下植物，再用後面的牙齒切碎食物。這是屬級復原，皮膚色澤及花紋是想像的。",
+      "parts": [
+        "眉角",
+        "頸盾",
+        "喙"
+      ]
+    },
+    {
+      "id": "diplodocus",
+      "name": "梁龍",
+      "english": "Diplodocus",
+      "latin": "Diplodocus",
+      "kind": "科學復原",
+      "author": "大埔舊墟公立學校《六樓童話科學館》校本專案",
+      "license": "本作自製，僅供本作使用。保留權利。",
+      "terms": null,
+      "modelSource": "自製立體教具及復原，無外部模型網址",
+      "reference": "https://www.nhm.ac.uk/discover/dino-directory/diplodocus.html",
+      "modifications": "可隨專案修改，未另授予校外轉載權。顏色與姿態為示意。",
+      "size": "體長約 26 米",
+      "scaleExampleMM": [
+        "體長例子",
+        26000,
+        "十米",
+        10000
+      ],
+      "habitat": "侏羅紀晚期，今天美國西部一帶的陸地。",
+      "science": "梁龍靠四肢支撐身體。長長的頸可以幫助牠取食。頸部姿勢、皮膚顏色及花紋是復原推測。",
+      "parts": [
+        "長頸",
+        "後肢",
+        "長尾"
+      ]
+    },
+    {
+      "id": "fern",
+      "name": "腎蕨",
+      "english": "Tuberous sword fern",
+      "latin": "Nephrolepis cordifolia",
+      "kind": "教學模型",
+      "author": "大埔舊墟公立學校《六樓童話科學館》校本專案",
+      "license": "本作自製，僅供本作使用。保留權利。",
+      "terms": null,
+      "modelSource": "自製立體教具及復原，無外部模型網址",
+      "reference": "https://naturalhistory2.si.edu/botany/hawaiianflora/speciesdescr.cfm?genus=Nephrolepis&species=cordifolia",
+      "modifications": "可隨專案修改，未另授予校外轉載權。顏色與姿態為示意。",
+      "size": "一片葉可長約 30 至 70 厘米。小褐點為方便辨認略經放大。",
+      "scaleExampleMM": [
+        "葉長例子",
+        450,
+        "間尺",
+        300
+      ],
+      "habitat": "可在林地的地面或樹幹上生長，喜歡有水分的地方。",
+      "science": "這一整把羽毛般的構造是腎蕨的一片葉。轉到背面，放大看看中段羽片上的小褐點。",
+      "parts": [
+        "羽片",
+        "葉軸",
+        "孢子囊群"
+      ]
+    },
+    {
+      "id": "nest",
+      "name": "巢蕨",
+      "english": "Bird’s nest fern",
+      "latin": "Asplenium nidus",
+      "kind": "教學模型",
+      "author": "大埔舊墟公立學校《六樓童話科學館》校本專案",
+      "license": "本作自製，僅供本作使用。保留權利。",
+      "terms": null,
+      "modelSource": "自製立體教具及復原，無外部模型網址",
+      "reference": "https://biodiversitysg.nparks.gov.sg/our-biodiversity/ferns/bird-s-nest-fern/",
+      "modifications": "可隨專案修改，未另授予校外轉載權。顏色與姿態為示意。",
+      "size": "有些成年植株的一片葉可長約 1.5 米。這裏比較單葉長度。",
+      "scaleExampleMM": [
+        "葉長例子",
+        1500,
+        "一米尺",
+        1000
+      ],
+      "habitat": "熱帶潮濕森林中，常附生在樹幹和樹枝上，靠樹木支撐。",
+      "science": "從上面看，葉片圍成鳥巢般的形狀，可以接住落葉。比較一下，它和腎蕨的葉形有甚麼不同？",
+      "parts": [
+        "葉片",
+        "葉叢中心",
+        "葉背"
+      ]
+    },
+    {
+      "id": "carrot",
+      "name": "甘筍的根",
+      "english": "Carrot · storage root",
+      "latin": "Daucus carota subsp. sativus",
+      "kind": "教學模型",
+      "author": "大埔舊墟公立學校《六樓童話科學館》校本專案",
+      "license": "本作自製，僅供本作使用。保留權利。",
+      "terms": null,
+      "modelSource": "自製立體教具及復原，無外部模型網址",
+      "reference": "https://plants.ces.ncsu.edu/plants/daucus-carota-subsp-sativus/",
+      "modifications": "可隨專案修改，未另授予校外轉載權。顏色與姿態為示意。",
+      "size": "有些品種的肉質部分約長 18 至 23 厘米。幼細的側根經放大。",
+      "scaleExampleMM": [
+        "根長例子",
+        200,
+        "間尺",
+        300
+      ],
+      "habitat": "農田或菜圃常見的栽培植物，適合在疏鬆、排水良好的土壤裏生長。",
+      "science": "甘筍又叫胡蘿蔔。橙色的肥大部分主要是貯藏養分的主根。仔細看看，從表面還長出甚麼？",
+      "parts": [
+        "主根",
+        "側根",
+        "葉柄"
+      ]
+    },
+    {
+      "id": "cane",
+      "name": "甘蔗莖",
+      "english": "Sugarcane · stem",
+      "latin": "Saccharum officinarum",
+      "kind": "教學模型",
+      "author": "大埔舊墟公立學校《六樓童話科學館》校本專案",
+      "license": "本作自製，僅供本作使用。保留權利。",
+      "terms": null,
+      "modelSource": "自製立體教具及復原，無外部模型網址",
+      "reference": "https://ask.ifas.ufl.edu/publication/sc034",
+      "modifications": "可隨專案修改，未另授予校外轉載權。顏色與姿態為示意。",
+      "size": "莖的直徑約 2 至 5 厘米。模型展示一段切下的莖，比例尺比較莖的粗幼。",
+      "scaleExampleMM": [
+        "莖直徑例子",
+        40,
+        "間尺",
+        150
+      ],
+      "habitat": "溫暖、有充足陽光和水分的地區常有種植。",
+      "science": "甘蔗有一圈圈的節。沿着莖找一找，小小的芽藏在哪裏？甘蔗會把糖分貯存在莖裏。",
+      "parts": [
+        "節",
+        "節間",
+        "芽"
+      ]
+    },
+    {
+      "id": "pod",
+      "name": "豌豆莢",
+      "english": "Garden pea · open pod",
+      "latin": "Pisum sativum",
+      "kind": "教學模型",
+      "author": "大埔舊墟公立學校《六樓童話科學館》校本專案",
+      "license": "本作自製，僅供本作使用。保留權利。",
+      "terms": null,
+      "modelSource": "自製立體教具及復原，無外部模型網址",
+      "reference": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200012282",
+      "modifications": "可隨專案修改，未另授予校外轉載權。顏色與姿態為示意。",
+      "size": "豆莢約長 2.5 至 12 厘米，可有 2 至 10 粒種子。這裏示範一個有七粒的豆莢。",
+      "scaleExampleMM": [
+        "莢長例子",
+        90,
+        "間尺",
+        150
+      ],
+      "habitat": "在菜園和農田栽種，卷鬚可以攀着支架生長。",
+      "science": "花的子房發育成果實，裏面的胚珠受精後可發育成種子。打開一個豌豆莢，就可以看到一排種子。",
+      "parts": [
+        "種子",
+        "果皮",
+        "果柄"
+      ]
+    },
+    {
+      "id": "crab",
+      "name": "美洲藍蟹",
+      "english": "Atlantic blue crab · DPO 200038",
+      "latin": "Callinectes sapidus",
+      "kind": "館藏標本數碼模型",
+      "author": "Smithsonian · Environmental Research Center · DPO 200038 · 館方立體模型，展出時轉向和縮放。",
+      "license": "CC0 1.0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modelSource": "https://3d.si.edu/object/3d/b0bf6d44-af22-40dc-bd85-7d66255be4a7",
+      "reference": "https://3d.si.edu/object/3d/b0bf6d44-af22-40dc-bd85-7d66255be4a7",
+      "modifications": "Museum Web3D derivatives unchanged. Rotated for display, rescaled and rendered to thumbnails. Reuse, adaptation and redistribution allowed. Retain the source for identification. No endorsement implied.",
+      "size": "館方數碼模型原座標的最大軸跨度約 22 厘米。包括伸出的足，並非甲寬。",
+      "scaleExampleMM": [
+        "模型跨度",
+        220,
+        "間尺",
+        300
+      ],
+      "habitat": "大西洋西岸的河口和沿岸潟湖。這是雌蟹標本，展示姿勢固定，原模型不帶原色。",
+      "science": "看看最後一對腳。扁扁的末端像小槳，適合在水中游泳。轉到腹面，找找摺在身下的腹部。",
+      "parts": [
+        "頭胸甲",
+        "游泳足"
+      ]
+    },
+    {
+      "id": "coral",
+      "name": "鹿角珊瑚標本",
+      "english": "Branching Acropora · USNM 268",
+      "latin": "Acropora secale",
+      "kind": "館藏珊瑚骨骼",
+      "author": "Smithsonian · National Museum of Natural History · USNM 268 · 館方立體模型，展出時轉向和縮放。",
+      "license": "CC0 1.0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modelSource": "https://3d.si.edu/object/3d/cb2e1f4d-8eaa-454b-b61d-cc78b6b64b7b",
+      "reference": "https://3d.si.edu/object/3d/cb2e1f4d-8eaa-454b-b61d-cc78b6b64b7b",
+      "modifications": "Museum Web3D derivatives unchanged. Rotated for display, rescaled and rendered to thumbnails. Reuse, adaptation and redistribution allowed. Retain the source for identification. No endorsement implied.",
+      "size": "館方數碼模型原座標的最大軸跨度約 25.8 厘米。只量這件標本的建模範圍，並非整片生長中群體的大小。",
+      "scaleExampleMM": [
+        "模型跨度",
+        258,
+        "間尺",
+        300
+      ],
+      "habitat": "南太平洋 · 館藏採集地記作東印度群島。",
+      "science": "珊瑚是動物。眼前只剩石灰質的骨骼。放大看細小杯孔，想像當中原有的珊瑚蟲。",
+      "parts": [
+        "分枝",
+        "珊瑚杯"
+      ]
+    },
+    {
+      "id": "staghorn",
+      "name": "鹿角珊瑚",
+      "english": "Staghorn coral · USNM 15478",
+      "latin": "Acropora cervicornis",
+      "kind": "館藏珊瑚骨骼",
+      "author": "Smithsonian · National Museum of Natural History · USNM 15478 · 館方立體模型，展出時轉向和縮放。",
+      "license": "CC0 1.0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modelSource": "https://3d.si.edu/object/3d/8e3e67d1-591a-4488-b437-dee35e796d9e",
+      "reference": "https://3d.si.edu/object/3d/8e3e67d1-591a-4488-b437-dee35e796d9e",
+      "modifications": "Museum Web3D derivatives unchanged. Rotated for display, rescaled and rendered to thumbnails. Reuse, adaptation and redistribution allowed. Retain the source for identification. No endorsement implied.",
+      "size": "館方數碼模型原座標的最大軸跨度約 21.6 厘米。只量這件標本的建模範圍，並非整片生長中群體的大小。",
+      "scaleExampleMM": [
+        "模型跨度",
+        216,
+        "間尺",
+        300
+      ],
+      "habitat": "西大西洋珊瑚礁 · 在美國佛羅里達群島採集。",
+      "science": "細長的珊瑚枝交錯向外伸。和掌狀鹿角珊瑚比較，哪一件的分枝較扁？",
+      "parts": [
+        "細枝",
+        "枝面"
+      ]
+    },
+    {
+      "id": "elkhorn",
+      "name": "掌狀鹿角珊瑚",
+      "english": "Elkhorn coral · USNM 3968",
+      "latin": "Acropora palmata",
+      "kind": "館藏珊瑚骨骼",
+      "author": "Smithsonian · National Museum of Natural History · USNM 3968 · 館方立體模型，展出時轉向和縮放。",
+      "license": "CC0 1.0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modelSource": "https://3d.si.edu/object/3d/6fd30c79-3345-4d06-b27c-99d5b320ce5f",
+      "reference": "https://3d.si.edu/object/3d/6fd30c79-3345-4d06-b27c-99d5b320ce5f",
+      "modifications": "Museum Web3D derivatives unchanged. Rotated for display, rescaled and rendered to thumbnails. Reuse, adaptation and redistribution allowed. Retain the source for identification. No endorsement implied.",
+      "size": "館方數碼模型原座標的最大軸跨度約 31.5 厘米。只量這件標本的建模範圍，並非整片生長中群體的大小。",
+      "scaleExampleMM": [
+        "模型跨度",
+        315,
+        "間尺",
+        300
+      ],
+      "habitat": "西大西洋較淺的珊瑚礁 · 來自美國佛羅里達。",
+      "science": "分枝扁闊，有點像駝鹿的角。轉到側面，看看扁平和厚實的部分。",
+      "parts": [
+        "枝端",
+        "骨骼表面"
+      ]
+    },
+    {
+      "id": "finger",
+      "name": "指形鹿角珊瑚",
+      "english": "Finger-like Acropora · USNM 48086",
+      "latin": "Acropora digitifera",
+      "kind": "館藏珊瑚骨骼",
+      "author": "Smithsonian · National Museum of Natural History · USNM 48086 · 館方立體模型，展出時轉向和縮放。",
+      "license": "CC0 1.0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modelSource": "https://3d.si.edu/object/3d/bfcdeb60-2d75-4a04-8d16-52f216b33351",
+      "reference": "https://3d.si.edu/object/3d/bfcdeb60-2d75-4a04-8d16-52f216b33351",
+      "modifications": "Museum Web3D derivatives unchanged. Rotated for display, rescaled and rendered to thumbnails. Reuse, adaptation and redistribution allowed. Retain the source for identification. No endorsement implied.",
+      "size": "館方數碼模型原座標的最大軸跨度約 5.2 厘米。只量這件標本的建模範圍，並非整片生長中群體的大小。",
+      "scaleExampleMM": [
+        "模型跨度",
+        52,
+        "間尺",
+        300
+      ],
+      "habitat": "印度洋區域的淺水礁 · 館藏採集地為沙特阿拉伯吉達以北。",
+      "science": "這是小範圍的放大模型。留意手指形的分枝和側邊突出的珊瑚杯。",
+      "parts": [
+        "枝端",
+        "側面"
+      ]
+    },
+    {
+      "id": "brain",
+      "name": "溝紋腦珊瑚",
+      "english": "Grooved brain coral · USNM 74947",
+      "latin": "Diploria labyrinthiformis",
+      "kind": "館藏珊瑚骨骼",
+      "author": "Smithsonian · National Museum of Natural History · USNM 74947 · 館方立體模型，展出時轉向和縮放。",
+      "license": "CC0 1.0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modelSource": "https://3d.si.edu/object/3d/87738412-3acd-45d1-bff4-3ab67093470e",
+      "reference": "https://3d.si.edu/object/3d/87738412-3acd-45d1-bff4-3ab67093470e",
+      "modifications": "Museum Web3D derivatives unchanged. Rotated for display, rescaled and rendered to thumbnails. Reuse, adaptation and redistribution allowed. Retain the source for identification. No endorsement implied.",
+      "size": "館方數碼模型原座標的最大軸跨度約 10.8 厘米。只量這件標本的建模範圍，並非整片生長中群體的大小。",
+      "scaleExampleMM": [
+        "模型跨度",
+        108,
+        "間尺",
+        300
+      ],
+      "habitat": "加勒比海的礁區 · 來自伯利茲的斑塊礁。",
+      "science": "彎彎曲曲的脊和溝看起來像迷宮。「腦珊瑚」描述外形，這是珊瑚群體留下的骨骼。",
+      "parts": [
+        "溝槽",
+        "隆脊"
+      ]
+    },
+    {
+      "id": "porites",
+      "name": "柱形微孔珊瑚",
+      "english": "Cylindrical finger coral · USNM 708",
+      "latin": "Porites cylindrica",
+      "kind": "館藏珊瑚骨骼",
+      "author": "Smithsonian · National Museum of Natural History · USNM 708 · 館方立體模型，展出時轉向和縮放。",
+      "license": "CC0 1.0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modelSource": "https://3d.si.edu/object/3d/1bc97e79-1481-4040-9580-916de1034c0e",
+      "reference": "https://3d.si.edu/object/3d/1bc97e79-1481-4040-9580-916de1034c0e",
+      "modifications": "Museum Web3D derivatives unchanged. Rotated for display, rescaled and rendered to thumbnails. Reuse, adaptation and redistribution allowed. Retain the source for identification. No endorsement implied.",
+      "size": "館方數碼模型原座標的最大軸跨度約 12.8 厘米。只量這件標本的建模範圍，並非整片生長中群體的大小。",
+      "scaleExampleMM": [
+        "模型跨度",
+        128,
+        "間尺",
+        300
+      ],
+      "habitat": "印度洋及太平洋熱帶珊瑚礁 · 這件來自斐濟。",
+      "science": "枝條呈柱狀。放大看看表面密集的微小珊瑚杯，再比較另一種分枝形狀。",
+      "parts": [
+        "柱形分枝",
+        "表面小孔"
+      ]
+    },
+    {
+      "id": "pigeon",
+      "name": "岩鴿頭骨",
+      "english": "Rock pigeon skull",
+      "latin": "Columba livia",
+      "kind": "館藏骨骼掃描",
+      "author": "SimoneFarina77 · Natural History Museum of the University of Pisa · AV 6664。局部裁去展示支架。已改向、減面、烘焙及示意配色。模型和縮圖沿用",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modelSource": "https://commons.wikimedia.org/wiki/File:Columba_livia_3d_scan_Natural_History_Museum_University_of_Pisa_AV_6664.stl",
+      "reference": "https://commons.wikimedia.org/wiki/File:Columba_livia_3d_scan_Natural_History_Museum_University_of_Pisa_AV_6664.stl",
+      "modifications": "Display orientation, simplification, UV unwrap, ambient occlusion, normal bake, compression, illustrative colouring and rendered thumbnails. Display stand partially trimmed. Source and derivatives of this object retain the stated licence. No endorsement implied.",
+      "size": "同種活鳥體長例子約 32 厘米。館藏網格沒有核實實長，比例線參考活體。",
+      "scaleExampleMM": [
+        "同種活鳥體長例子",
+        320,
+        "間尺",
+        300
+      ],
+      "habitat": "原生於峭壁，亦常在城市樓宇築巢。",
+      "science": "頭骨前端伸出細長的喙。比較短耳鴞的喙，看看哪一種向下鈎曲得較多。 支架殘段不屬於骨骼。",
+      "parts": [
+        "眼眶",
+        "上喙"
+      ]
+    },
+    {
+      "id": "owl",
+      "name": "短耳鴞頭骨",
+      "english": "Short-eared owl skull",
+      "latin": "Asio flammeus",
+      "kind": "館藏骨骼掃描",
+      "author": "SimoneFarina77 · Natural History Museum of the University of Pisa · AV 7077。局部裁去展示支架。已改向、減面、烘焙及示意配色。模型和縮圖沿用",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modelSource": "https://commons.wikimedia.org/wiki/File:Asio_flammeus_3d_scan_Natural_History_Museum_University_of_Pisa_AV_7077.stl",
+      "reference": "https://commons.wikimedia.org/wiki/File:Asio_flammeus_3d_scan_Natural_History_Museum_University_of_Pisa_AV_7077.stl",
+      "modifications": "Display orientation, simplification, UV unwrap, ambient occlusion, normal bake, compression, illustrative colouring and rendered thumbnails. Display stand partially trimmed. Source and derivatives of this object retain the stated licence. No endorsement implied.",
+      "size": "同種活鳥體長例子約 36 厘米。館藏網格沒有核實實長，比例線參考活體。",
+      "scaleExampleMM": [
+        "同種活鳥體長例子",
+        360,
+        "間尺",
+        300
+      ],
+      "habitat": "草原、沼澤和其他開闊地。",
+      "science": "細看上喙彎曲的尖端。牠的短『耳』是羽簇，單看頭骨看不到羽毛。 支架殘段不屬於骨骼。",
+      "parts": [
+        "鈎狀上喙",
+        "眼眶"
+      ]
+    },
+    {
+      "id": "lovebird",
+      "name": "紅頭牡丹鸚鵡骨架",
+      "english": "Red-headed lovebird skeleton",
+      "latin": "Agapornis pullarius",
+      "kind": "館藏骨骼掃描",
+      "author": "Patrizia17 · Natural History Museum of the University of Pisa · AV-6924。局部裁去展示支架。已改向、減面、烘焙及示意配色。模型和縮圖沿用",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modelSource": "https://commons.wikimedia.org/wiki/File:Agapornis_pullarius_3d_scan_Natural_History_Museum_University_of_Pisa_AV-6924.stl",
+      "reference": "https://commons.wikimedia.org/wiki/File:Agapornis_pullarius_3d_scan_Natural_History_Museum_University_of_Pisa_AV-6924.stl",
+      "modifications": "Display orientation, simplification, UV unwrap, ambient occlusion, normal bake, compression, illustrative colouring and rendered thumbnails. Display stand partially trimmed. Source and derivatives of this object retain the stated licence. No endorsement implied.",
+      "size": "同種活鳥體長例子約 14 厘米。館藏網格沒有核實實長，比例線參考活體。",
+      "scaleExampleMM": [
+        "同種活鳥體長例子",
+        140,
+        "間尺",
+        300
+      ],
+      "habitat": "非洲熱帶草原、林緣和較開闊的林地。",
+      "science": "由頭部沿着頸椎找到身體。羽毛掩蓋了頸部輪廓，活鳥看起來較圓。 支架殘段不屬於骨骼。",
+      "parts": [
+        "上喙",
+        "頸椎"
+      ]
+    },
+    {
+      "id": "camel",
+      "name": "單峰駱駝骨架",
+      "english": "Dromedary skeleton",
+      "latin": "Camelus dromedarius",
+      "kind": "館藏骨骼掃描",
+      "author": "SimoneFarina77 · Natural History Museum of the University of Pisa · C 2832。已改向、減面、烘焙及示意配色。模型和縮圖沿用",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modelSource": "https://commons.wikimedia.org/wiki/File:Camelus_dromedarius_3d_scan_Natural_History_Museum_University_of_Pisa_C_2832.stl",
+      "reference": "https://commons.wikimedia.org/wiki/File:Camelus_dromedarius_3d_scan_Natural_History_Museum_University_of_Pisa_C_2832.stl",
+      "modifications": "Display orientation, simplification, UV unwrap, ambient occlusion, normal bake, compression, illustrative colouring and rendered thumbnails. Source and derivatives of this object retain the stated licence. No endorsement implied.",
+      "size": "成年雄性肩高例子約 1.9 米。館藏網格沒有核實實長，比例線參考活體。",
+      "scaleExampleMM": [
+        "成年雄性肩高例子",
+        1900,
+        "一米尺",
+        1000
+      ],
+      "habitat": "多見於炎熱乾燥的荒漠和半荒漠地帶。",
+      "science": "在背部找找看，為甚麼沒有大大的駝峰？駝峰主要儲存脂肪，骨架不能顯示它的完整外形。",
+      "parts": [
+        "頸椎",
+        "肋骨",
+        "前肢"
+      ]
+    },
+    {
+      "id": "snapper",
+      "name": "擬鱷龜頭骨",
+      "english": "Common snapping turtle skull",
+      "latin": "Chelydra serpentina",
+      "kind": "館藏骨骼掃描",
+      "author": "SimoneFarina77 · Natural History Museum of the University of Pisa · B 2030。已改向、減面、烘焙及示意配色。模型和縮圖沿用",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modelSource": "https://commons.wikimedia.org/wiki/File:Chelydra_serpentina_3d_scan_Natural_History_Museum_University_of_Pisa_B_2030.stl",
+      "reference": "https://commons.wikimedia.org/wiki/File:Chelydra_serpentina_3d_scan_Natural_History_Museum_University_of_Pisa_B_2030.stl",
+      "modifications": "Display orientation, simplification, UV unwrap, ambient occlusion, normal bake, compression, illustrative colouring and rendered thumbnails. Source and derivatives of this object retain the stated licence. No endorsement implied.",
+      "size": "同種背甲長例子約 30 厘米。館藏網格沒有核實實長，比例線參考活體。",
+      "scaleExampleMM": [
+        "同種背甲長例子",
+        300,
+        "間尺",
+        300
+      ],
+      "habitat": "北美洲的池塘、湖泊及緩流河道。",
+      "science": "吻端形似喙，沒有一排牙齒。試把頭骨轉到正面，再與蠵龜頭骨比較。",
+      "parts": [
+        "眼眶",
+        "下頜"
+      ]
+    },
+    {
+      "id": "nile",
+      "name": "尼羅鱷頭骨",
+      "english": "Nile crocodile skull",
+      "latin": "Crocodylus niloticus",
+      "kind": "館藏骨骼掃描",
+      "author": "Patrizia17 · Natural History Museum of the University of Pisa · B 2163。已改向、減面、烘焙及示意配色。模型和縮圖沿用",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modelSource": "https://commons.wikimedia.org/wiki/File:Crocodylus_niloticus_3d_scan_Natural_History_Museum_University_of_Pisa_B_2163.stl",
+      "reference": "https://commons.wikimedia.org/wiki/File:Crocodylus_niloticus_3d_scan_Natural_History_Museum_University_of_Pisa_B_2163.stl",
+      "modifications": "Display orientation, simplification, UV unwrap, ambient occlusion, normal bake, compression, illustrative colouring and rendered thumbnails. Source and derivatives of this object retain the stated licence. No endorsement implied.",
+      "size": "同種體長例子約 4 米。館藏網格沒有核實實長，比例線參考活體。",
+      "scaleExampleMM": [
+        "同種體長例子",
+        4000,
+        "一米尺",
+        1000
+      ],
+      "habitat": "非洲的河流、湖泊和濕地。",
+      "science": "展品以頭骨上部為主。轉到俯視，與恆河鱷比較吻部的闊度。",
+      "parts": [
+        "齒列",
+        "吻部"
+      ]
+    },
+    {
+      "id": "gharial",
+      "name": "恆河鱷頭骨",
+      "english": "Gharial skull",
+      "latin": "Gavialis gangeticus",
+      "kind": "館藏骨骼掃描",
+      "author": "Patrizia17 · Natural History Museum of the University of Pisa · B 57。已改向、減面、烘焙及示意配色。模型和縮圖沿用",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modelSource": "https://commons.wikimedia.org/wiki/File:Gavialis_gangeticus_3d_scan_Natural_History_Museum_University_of_Pisa_B_57.stl",
+      "reference": "https://commons.wikimedia.org/wiki/File:Gavialis_gangeticus_3d_scan_Natural_History_Museum_University_of_Pisa_B_57.stl",
+      "modifications": "Display orientation, simplification, UV unwrap, ambient occlusion, normal bake, compression, illustrative colouring and rendered thumbnails. Small isolated fragments filtered. Source and derivatives of this object retain the stated licence. No endorsement implied.",
+      "size": "同種體長例子約 4.5 米。館藏網格沒有核實實長，比例線參考活體。",
+      "scaleExampleMM": [
+        "同種體長例子",
+        4500,
+        "一米尺",
+        1000
+      ],
+      "habitat": "南亞的大型河流和沙岸。",
+      "science": "長而窄的吻部配合尖齒，有助在水中捕捉魚類。俯視時最容易比較吻部的形狀。",
+      "parts": [
+        "長吻",
+        "下頜"
+      ]
+    },
+    {
+      "id": "walrus",
+      "name": "海象頭骨",
+      "english": "Walrus skull",
+      "latin": "Odobenus rosmarus",
+      "kind": "館藏骨骼掃描",
+      "author": "Patrizia17 · Natural History Museum of the University of Pisa · C 1215。已改向、減面、烘焙及示意配色。模型和縮圖沿用",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modelSource": "https://commons.wikimedia.org/wiki/File:Odobenus_rosmarus_3d_scan_Natural_History_Museum_University_of_Pisa_C_1215.stl",
+      "reference": "https://commons.wikimedia.org/wiki/File:Odobenus_rosmarus_3d_scan_Natural_History_Museum_University_of_Pisa_C_1215.stl",
+      "modifications": "Display orientation, simplification, UV unwrap, ambient occlusion, normal bake, compression, illustrative colouring and rendered thumbnails. Source and derivatives of this object retain the stated licence. No endorsement implied.",
+      "size": "成年雄性體長例子約 3 米。館藏網格沒有核實實長，比例線參考活體。",
+      "scaleExampleMM": [
+        "成年雄性體長例子",
+        3000,
+        "一米尺",
+        1000
+      ],
+      "habitat": "北極附近的淺海、浮冰和海岸。",
+      "science": "兩條長牙是特別長的上犬齒。雄性和雌性海象都能長出這樣的牙。",
+      "parts": [
+        "長牙",
+        "上頜"
+      ]
+    },
+    {
+      "id": "harpseal",
+      "name": "豎琴海豹骨架",
+      "english": "Harp seal skeleton",
+      "latin": "Pagophilus groenladicus",
+      "kind": "館藏骨骼掃描",
+      "author": "Patrizia17 · Natural History Museum of the University of Pisa · C 1401。已改向、減面、烘焙及示意配色。模型和縮圖沿用",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modelSource": "https://commons.wikimedia.org/wiki/File:Pagophilus_groenladicus_3d_scan_Natural_History_Museum_University_of_Pisa_C_1401.stl",
+      "reference": "https://commons.wikimedia.org/wiki/File:Pagophilus_groenladicus_3d_scan_Natural_History_Museum_University_of_Pisa_C_1401.stl",
+      "modifications": "Display orientation, simplification, UV unwrap, ambient occlusion, normal bake, compression, illustrative colouring and rendered thumbnails. Source and derivatives of this object retain the stated licence. No endorsement implied.",
+      "size": "同種體長例子約 1.6 米。館藏網格沒有核實實長，比例線參考活體。",
+      "scaleExampleMM": [
+        "同種體長例子",
+        1600,
+        "一米尺",
+        1000
+      ],
+      "habitat": "北大西洋和北冰洋一帶，繁殖季節與海冰關係密切。",
+      "science": "前後肢都能找到細長的指趾骨。骨架顯示了肢體的構造，活體的鰭狀肢還有皮膚和其他軟組織。",
+      "parts": [
+        "前肢",
+        "後肢"
+      ]
+    },
+    {
+      "id": "minke",
+      "name": "小鬚鯨骨架",
+      "english": "Common minke whale skeleton",
+      "latin": "Balaenoptera acutorostrata",
+      "kind": "館藏骨骼掃描",
+      "author": "Patrizia17 · Natural History Museum of the University of Pisa · C 261。已改向、減面、烘焙及示意配色。模型和縮圖沿用",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modelSource": "https://commons.wikimedia.org/wiki/File:Balaenoptera_acutorostrata_3d_scan_Natural_History_Museum_University_of_Pisa_C_261.stl",
+      "reference": "https://commons.wikimedia.org/wiki/File:Balaenoptera_acutorostrata_3d_scan_Natural_History_Museum_University_of_Pisa_C_261.stl",
+      "modifications": "Display orientation, simplification, UV unwrap, ambient occlusion, normal bake, compression, illustrative colouring and rendered thumbnails. Source and derivatives of this object retain the stated licence. No endorsement implied.",
+      "size": "同種體長例子約 8 米。館藏網格沒有核實實長，比例線參考活體。",
+      "scaleExampleMM": [
+        "同種體長例子",
+        8000,
+        "一米尺",
+        1000
+      ],
+      "habitat": "分布於多個海域，近岸和外海都可見。",
+      "science": "從頭骨沿着脊柱望向尾部。鯨是用肺呼吸的哺乳動物。尾鰭的軟組織不會完整保留在骨架上。",
+      "parts": [
+        "頭骨",
+        "脊柱"
+      ]
+    },
+    {
+      "id": "pagurus",
+      "name": "寄居蟹正模",
+      "english": "Hermit crab · holotype",
+      "latin": "Pagurus fraserorum",
+      "kind": "微型斷層重建",
+      "author": "Landschoff、Komai、du Plessis、Gouws 及 Griffiths（2018） · Iziko South African Museum · SAMC MB-A066790。已改向、減面、烘焙及示意配色。模型和縮圖沿用",
+      "license": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "modelSource": "https://doi.org/10.1371/journal.pone.0203107.s001",
+      "reference": "https://doi.org/10.1371/journal.pone.0203107.s001",
+      "modifications": "Display orientation, simplification, UV unwrap, ambient occlusion, normal bake, compression, illustrative colouring and rendered thumbnails. Small isolated fragments filtered. Source and derivatives of this object retain the stated licence. No endorsement implied.",
+      "size": "正模頭胸盾長 2.7 毫米，由額角尖量至盾後緣中央。這不是全身長度。",
+      "scaleExampleMM": [
+        "正模頭胸盾長",
+        2.7,
+        "一厘米",
+        10
+      ],
+      "habitat": "南非沿岸的海底。",
+      "science": "這是用來命名新物種的雄性標本。微型電腦斷層掃描突顯鈣化構造，柔軟的腹部和細毛沒有完整顯示。",
+      "parts": [
+        "大螯",
+        "步足"
+      ]
+    },
+    {
+      "id": "midge",
+      "name": "幽蚊幼蟲頭部",
+      "english": "Phantom midge larval head",
+      "latin": "Chaoborus obscuripes",
+      "kind": "微型斷層重建",
+      "author": "S. Kruppert, L. Deussen, L. C. Weiss, M. Horstmann, J. O. Wolff, T. Kleinteich, S. N. Gorb & R. Tollrian (2019) · Ruhr University Bochum and co-authors · PLOS ONE e0214013 S2 Fig。已改向、減面、烘焙及示意配色。模型和縮圖沿用",
+      "license": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "modelSource": "https://doi.org/10.1371/journal.pone.0214013.s002",
+      "reference": "https://doi.org/10.1371/journal.pone.0214013.s002",
+      "modifications": "Display orientation, simplification, UV unwrap, ambient occlusion, normal bake, compression, illustrative colouring and rendered thumbnails. Small isolated fragments filtered. Source and derivatives of this object retain the stated licence. No endorsement implied.",
+      "size": "掃描體素的邊長為 1 微米，即 0.001 毫米。比例線顯示掃描細緻度，研究沒有直接提供這個模型的頭長。",
+      "scaleExampleMM": [
+        "掃描體素邊長",
+        0.001,
+        "十微米",
+        0.01
+      ],
+      "habitat": "幼蟲生活在淡水中，以小型水生動物為食。",
+      "science": "觀察捕食構造張開時的形狀。這是研究人員從斷層資料重建立體表面後擺出的姿態，沒有拍下實際捕食動作。",
+      "parts": [
+        "觸角",
+        "頭殼"
+      ]
+    }
+  ]
+}
